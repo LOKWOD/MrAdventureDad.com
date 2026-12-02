@@ -68,6 +68,7 @@ if(!existsSync(resolve(root,'weekend-november-7-8-2026.html')))fail('Current Nov
 if(!existsSync(resolve(root,'weekend-november-14-15-2026.html')))fail('Current Nov 14-15 weekend roundup missing');
 if(!existsSync(resolve(root,'weekend-november-21-22-2026.html')))fail('Current Nov 21-22 weekend roundup missing');
 if(!existsSync(resolve(root,'weekend-november-28-29-2026.html')))fail('Current Nov 28-29 weekend roundup missing');
+if(!existsSync(resolve(root,'weekend-december-5-6-2026.html')))fail('Current Dec 5-6 weekend roundup missing');
 const placements=pages.reduce((n,p)=>n+allHtml.reduce((m,h)=>m+[...h.matchAll(new RegExp(`<img\\b[^>]*src="[^"]*${p.image.replaceAll('.','\\.')}`, 'g'))].length,0),0);
 if(placements!==11)fail(`Expected 11 image placements across articles, homepage, hubs and credits, found ${placements}`);
 console.log('November 9 daily audit passed: 3 pages, full 225-page inventory, 3 unique titles/slugs/images, 3 new and 273 sitewide affiliate links, primary sources, weekly-roundup separation, schema, credits and internal links present.');
