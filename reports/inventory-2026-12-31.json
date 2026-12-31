@@ -1,0 +1,2051 @@
+{
+  "generated": "2026-12-31",
+  "totalGuides": 207,
+  "rows": [
+    {
+      "file": "guides/adirondacks-family-weekend.html",
+      "title": "The no-overthinking Adirondacks family weekend",
+      "description": "A flexible Adirondacks family weekend plan built around scenery, easy outdoor time and good food.",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/Fall%20in%20the%20Adirondack%20Mountains.jpg?width=1800"
+      ]
+    },
+    {
+      "file": "guides/after-school-nature-walk-30-minute-plan.html",
+      "title": "The 30-Minute After-School Nature Mission: One Loop, Three Clues, Home Before Dark",
+      "description": "A no-spend, 30-minute after-school nature-walk plan for school-age kids, with route gates, three observation clues, daylight checks and indoor fallbacks.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/after-school-nature-mission.webp",
+        "https://mradventuredad.com/assets/images/photos/after-school-nature-mission.webp",
+        "../assets/images/photos/after-school-nature-mission.webp"
+      ]
+    },
+    {
+      "file": "guides/amusement-park-survival-plan.html",
+      "title": "The Family Amusement Park Survival Plan",
+      "description": "Plan a family amusement-park day with height checks, ride priorities, food timing, heat management, separation rules and a graceful exit.",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/Family%20Kingdom%20Amusement%20Park%203.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/Family%20Kingdom%20Amusement%20Park%203.jpg?width=1200"
+      ]
+    },
+    {
+      "file": "guides/baltimore-woods-with-kids.html",
+      "title": "Baltimore Woods With Kids: Pick One Loop, Sign In, Leave the Dog Home",
+      "description": "A current Baltimore Woods family guide with free parking, center hours, trail-map planning, accessibility limits, restrooms, no-pet rules and a short-loop itinerary.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/baltimore-woods-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/baltimore-woods-family-plan.webp",
+        "../assets/images/photos/baltimore-woods-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/beaver-lake-nature-center-with-kids.html",
+      "title": "Beaver Lake Nature Center With Kids: The Two-Hour Day That Does Not Need More",
+      "description": "A realistic Beaver Lake Nature Center family plan covering trails, timing, current admission, pets, accessibility, food, weather, seasonal activities and kid-meltdown backups.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/beaver-lake-nature-center.webp",
+        "https://mradventuredad.com/assets/images/photos/beaver-lake-nature-center.webp",
+        "../assets/images/photos/beaver-lake-nature-center.webp",
+        "../assets/images/beaver-lake-family-plan.svg"
+      ]
+    },
+    {
+      "file": "guides/buttermilk-falls-state-park-with-kids.html",
+      "title": "Buttermilk Falls State Park With Kids: See the Lower Falls Before the 600-Foot Climb",
+      "description": "A lower-falls-first Buttermilk Falls family plan with current fees, trail status, swimming closure, stairs, pets, access, food and honest turnarounds.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/buttermilk-falls-state-park.webp",
+        "https://mradventuredad.com/assets/images/photos/buttermilk-falls-state-park.webp",
+        "../assets/images/photos/buttermilk-falls-state-park.webp"
+      ]
+    },
+    {
+      "file": "guides/camillus-erie-canal-park-with-kids.html",
+      "title": "Camillus Erie Canal Park With Kids: Museum First, Towpath Second",
+      "description": "Plan a realistic Camillus Erie Canal Park visit with kids: Sims Store Museum, a short towpath walk, seasonal boat-tour checks, accessibility and a clean exit.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/camillus-erie-canal-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/camillus-erie-canal-family-plan.webp",
+        "../assets/images/photos/camillus-erie-canal-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/cardboard-marble-maze-30-minute-family-engineering-build.html",
+      "title": "The 30-Minute Cardboard Marble Maze: Build, Test, Fix",
+      "description": "Build a no-spend cardboard tilt maze with school-age kids using a large craft ball, three design rules, timed tests and a low-energy paper version.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-cardboard-marble-maze.webp",
+        "https://mradventuredad.com/assets/images/photos/family-cardboard-marble-maze.webp",
+        "../assets/images/photos/family-cardboard-marble-maze.webp"
+      ]
+    },
+    {
+      "file": "guides/carpenters-brook-fish-hatchery-with-kids.html",
+      "title": "Carpenter’s Brook Fish Hatchery With Kids: Feed Fish, Read the Guide, Stop at 90 Minutes",
+      "description": "Plan a 60–90 minute Carpenter’s Brook Fish Hatchery visit with current hours, fish-feed cash, a visitor-guide route, playground and picnic backup.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/carpenters-brook-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/carpenters-brook-family-plan.webp",
+        "../assets/images/photos/carpenters-brook-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/central-new-york-family-trail-picker.html",
+      "title": "Central New York Family Trail Picker: Clark vs Green Lakes vs Baltimore Woods vs Beaver Lake",
+      "description": "Choose among Clark Reservation, Green Lakes, Baltimore Woods and Beaver Lake by trail consequence, surface, facilities, pet rules and the family’s real capacity.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/cny-family-trail-choice.webp",
+        "https://mradventuredad.com/assets/images/photos/cny-family-trail-choice.webp",
+        "../assets/images/photos/cny-family-trail-choice.webp"
+      ]
+    },
+    {
+      "file": "guides/central-rock-gym-syracuse-with-kids-first-visit.html",
+      "title": "Central Rock Gym Syracuse With Kids: Book the Help, Rent the Gear, Stop Early",
+      "description": "Plan a rental-first family climbing visit in Syracuse with an age-and-supervision call sheet, current official booking routes, a 90-minute envelope and clear stop points.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-climbing-first-visit-kit.webp",
+        "https://mradventuredad.com/assets/images/photos/family-climbing-first-visit-kit.webp",
+        "../assets/images/photos/family-climbing-first-visit-kit.webp"
+      ]
+    },
+    {
+      "file": "guides/chimney-bluffs-with-kids.html",
+      "title": "Chimney Bluffs With Kids: A Family Day-Trip Plan",
+      "description": "A realistic Chimney Bluffs family day trip from Syracuse with timing, parking, fees, trail strategy, packing, safety rules and a weather backup.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/chimney-bluffs.webp",
+        "https://mradventuredad.com/assets/images/photos/chimney-bluffs.webp",
+        "../assets/images/photos/chimney-bluffs.webp",
+        "../assets/images/chimney-bluffs-family-plan.svg"
+      ]
+    },
+    {
+      "file": "guides/chittenango-falls-with-kids.html",
+      "title": "Chittenango Falls With Kids: The View-First Day That Respects the Gorge",
+      "description": "A practical Chittenango Falls State Park family plan covering the upper view, optional gorge trail, current hours, fees, pets, accessibility, weather and backups.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/chittenango-falls.webp",
+        "https://mradventuredad.com/assets/images/photos/chittenango-falls.webp",
+        "../assets/images/photos/chittenango-falls.webp"
+      ]
+    },
+    {
+      "file": "guides/clark-reservation-state-park-with-kids.html",
+      "title": "Clark Reservation State Park With Kids: A Rim-First Day That Respects the Drop",
+      "description": "A practical Clark Reservation family plan with current hours, parking fee, cliff safety, pet rules, accessibility questions, picnic timing and bad-weather backups.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/clark-reservation-v2.webp",
+        "https://mradventuredad.com/assets/images/photos/clark-reservation-v2.webp",
+        "../assets/images/photos/clark-reservation-v2.webp"
+      ]
+    },
+    {
+      "file": "guides/cny-regional-market-with-kids-three-item-mission.html",
+      "title": "CNY Regional Market With Kids: Give Them a Three-Item Mission, Set the Cash Ceiling, Leave Before the Second Lap",
+      "description": "Plan a finishable CNY Regional Market visit with current official hours, parking, payment, restroom, access and pet rules plus a three-item school-age shopping mission.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/cny-regional-market-family-mission.webp",
+        "https://mradventuredad.com/assets/images/photos/cny-regional-market-family-mission.webp",
+        "../assets/images/photos/cny-regional-market-family-mission.webp"
+      ]
+    },
+    {
+      "file": "guides/cooperstown-family-day.html",
+      "title": "The Cooperstown Family Day That Works for Non-Baseball Kids Too",
+      "description": "Build a Cooperstown family day around baseball, lakefront space, food, history and an alternative route for children with different interests.",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/Cooperstown%20%2853059438366%29.jpg?width=1800",
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/Cooperstown%20%2853059438366%29.jpg?width=1800"
+      ]
+    },
+    {
+      "file": "guides/cornell-botanic-gardens-with-kids.html",
+      "title": "Cornell Botanic Gardens With Kids: One Garden Loop, One Arboretum Stop",
+      "description": "A practical Cornell Botanic Gardens family plan with current hours, free admission, parking, restrooms, accessibility, pets, weather and a short two-part route.",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/Nevin%20Welcome%20Center%20at%20the%20Cornell%20Botanic%20Gardens.jpg?width=1800",
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/Nevin%20Welcome%20Center%20at%20the%20Cornell%20Botanic%20Gardens.jpg?width=1800",
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/Nevin%20Welcome%20Center%20at%20the%20Cornell%20Botanic%20Gardens.jpg?width=1800"
+      ]
+    },
+    {
+      "file": "guides/corning-museum-of-glass-with-kids.html",
+      "title": "Corning Museum of Glass With Kids: Demo First, One Gallery Loop, Then Decide",
+      "description": "Plan Corning Museum of Glass with kids using a live demo, one focused gallery loop and an optional reserved project, with current costs, access and food logistics.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/corning-glass-museum-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/corning-glass-museum-family-plan.webp",
+        "../assets/images/photos/corning-glass-museum-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/delphi-falls-county-park-with-kids.html",
+      "title": "Delphi Falls County Park With Kids: Lower Falls First, Then Choose One Trail",
+      "description": "Plan a finishable family visit to Delphi Falls County Park near Cazenovia with a lower-falls-first route, current county rules, access and restroom checks, a one-trail decision, and a weather stop rule.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/delphi-falls-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/delphi-falls-family-plan.webp",
+        "../assets/images/photos/delphi-falls-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/erie-canal-museum-with-kids.html",
+      "title": "Erie Canal Museum With Kids: The 90-Minute Syracuse History Day",
+      "description": "A practical Erie Canal Museum family plan with current hours, donation guidance, parking, accessibility, restrooms, food, weather backups and a clean exit.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/erie-canal-museum-syracuse.webp",
+        "https://mradventuredad.com/assets/images/photos/erie-canal-museum-syracuse.webp",
+        "../assets/images/photos/erie-canal-museum-syracuse.webp"
+      ]
+    },
+    {
+      "file": "guides/everson-museum-with-kids.html",
+      "title": "Everson Museum With Kids: A 90-Minute Look, Sketch, Leave Plan",
+      "description": "Plan a focused 90-minute Everson Museum visit with current hours, admission, parking, gallery rules, accessibility tools, food and a clean family exit.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/everson-museum-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/everson-museum-family-plan.webp",
+        "../assets/images/photos/everson-museum-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/fall-leaf-pigment-chromatography-family-lab.html",
+      "title": "The 45-Minute Fall Leaf Pigment Lab: Separate the Colors Safely",
+      "description": "Run a careful 45-minute leaf-pigment paper chromatography activity with an adult-only alcohol zone, realistic timing, evidence notes and a no-solvent backup.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-leaf-pigment-lab.webp",
+        "https://mradventuredad.com/assets/images/photos/family-leaf-pigment-lab.webp",
+        "../assets/images/photos/family-leaf-pigment-lab.webp"
+      ]
+    },
+    {
+      "file": "guides/family-aa-aaa-battery-system-alkaline-nimh-guide.html",
+      "title": "Family AA/AAA Battery System: Alkaline vs NiMH Without the Junk Drawer",
+      "description": "Choose alkaline or rechargeable NiMH AA/AAA batteries by device manual, use pattern and charger compatibility, then store, rotate and recycle them safely.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-aa-aaa-battery-system.webp",
+        "https://mradventuredad.com/assets/images/photos/family-aa-aaa-battery-system.webp",
+        "../assets/images/photos/family-aa-aaa-battery-system.webp"
+      ]
+    },
+    {
+      "file": "guides/family-bathroom-stop-plan.html",
+      "title": "The Family Bathroom-Stop Plan: Before ‘I Have to Go’ Becomes the Itinerary",
+      "description": "A practical family bathroom-stop system for day trips, trails, road travel and crowded venues, with timing, hygiene, privacy, accessibility and accident backups.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-bathroom-stop-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/family-bathroom-stop-plan.webp",
+        "../assets/images/photos/family-bathroom-stop-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/family-beach-day-system.html",
+      "title": "The Family Beach Day System",
+      "description": "Run a family beach day with one load-in, shade, water, swim zones, food, dry clothes, sand control and a departure before everybody is cooked.",
+      "images": []
+    },
+    {
+      "file": "guides/family-bike-ride-plan.html",
+      "title": "The Family Bike Ride Plan",
+      "description": "Plan a family bike ride with fit checks, helmets, route design, road-crossing rules, repair gear, snacks and a turnaround before fatigue affects control.",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/Family%20bike%20ride%2C%20St%20Nicholas%20Park%20-%20geograph.org.uk%20-%203283561.jpg?width=800",
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/Family%20bike%20ride%2C%20St%20Nicholas%20Park%20-%20geograph.org.uk%20-%203283561.jpg?width=800"
+      ]
+    },
+    {
+      "file": "guides/family-binoculars-8x-vs-10x.html",
+      "title": "Family Binoculars: 8x vs 10x—and What Kids Can Actually Hold Still",
+      "description": "Choose family binoculars by magnification, field of view, weight, eye relief, focus and fit, then use the five-target acquisition drill before buying.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-binoculars.webp",
+        "https://mradventuredad.com/assets/images/photos/family-binoculars.webp",
+        "../assets/images/photos/family-binoculars.webp"
+      ]
+    },
+    {
+      "file": "guides/family-boot-dryer-fan-heated-passive-guide.html",
+      "title": "Family Boot Dryers: Forced Air vs Low Heat vs Passive—and the Material Gate",
+      "description": "Choose a family boot-drying system by footwear instructions, load, airflow, heat controls, electrical placement and actual overnight timing—not speed claims.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-boot-dryer-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/family-boot-dryer-categories.webp",
+        "../assets/images/photos/family-boot-dryer-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/family-bug-protection-guide.html",
+      "title": "Family Bug Protection: Repellent, Clothing and Tick Checks",
+      "description": "Build a family bug-protection system with EPA-registered repellent, clothing, route timing and repeatable tick checks—without buying a cloud of gadgets.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-bug-protection.webp",
+        "https://mradventuredad.com/assets/images/photos/family-bug-protection.webp",
+        "../assets/images/photos/family-bug-protection.webp"
+      ]
+    },
+    {
+      "file": "guides/family-calendar-reset-20-minute-plan.html",
+      "title": "The 20-Minute Family Calendar Reset: Tonight, Weekend, Break, Home",
+      "description": "A no-spend 20-minute family planning system that fills four time horizons, exposes conflicts, protects low-energy backups and stops endless weekend negotiation.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-calendar-reset.webp",
+        "https://mradventuredad.com/assets/images/photos/family-calendar-reset.webp",
+        "../assets/images/photos/family-calendar-reset.webp"
+      ]
+    },
+    {
+      "file": "guides/family-camping-sleep-system-guide.html",
+      "title": "The Family Camping Sleep System: Pads, Bags and a Better Night",
+      "description": "Build a family camping sleep system around ground insulation, temperature, fit and a realistic bedtime—before buying premium bags or oversized air beds.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-sleep-system.webp",
+        "https://mradventuredad.com/assets/images/photos/family-sleep-system.webp",
+        "../assets/images/photos/family-sleep-system.webp"
+      ]
+    },
+    {
+      "file": "guides/family-camping-sleeping-pads-foam-self-inflating-air-guide.html",
+      "title": "Family Camping Sleeping Pads: Foam vs Self-Inflating vs Air—and the R-Value Gate",
+      "description": "Choose a family camping sleeping pad by tested R-value, body fit, tent-floor math, inflation burden and repair reality—not a vague season label.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-camping-sleeping-pad-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/family-camping-sleeping-pad-categories.webp",
+        "../assets/images/photos/family-camping-sleeping-pad-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/family-car-cargo-organizers-tote-folding-box-lidded-bin-guide.html",
+      "title": "Family Car Cargo Organizers: Soft Tote vs Folding Box vs Lidded Bin—and the Hard-Brake Test",
+      "description": "Choose a family car cargo organizer by measuring the real vehicle, preserving emergency access, comparing soft totes, folding boxes and lidded bins, and applying a hard-brake cargo test.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-car-cargo-organizer-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/family-car-cargo-organizer-categories.webp",
+        "../assets/images/photos/family-car-cargo-organizer-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/family-car-jump-starter-lithium-jump-box-cables-guide.html",
+      "title": "Family Car Jump Starters: Lithium Pack vs Jump Box vs Cables—and the Manual-First Rule",
+      "description": "Compare lithium jump packs, larger portable jump boxes and jumper cables by vehicle compatibility, storage, inspection, maintenance and roadside risk.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-jump-starter-options.webp",
+        "https://mradventuredad.com/assets/images/photos/family-jump-starter-options.webp",
+        "../assets/images/photos/family-jump-starter-options.webp"
+      ]
+    },
+    {
+      "file": "guides/family-car-snow-removal-tools-scraper-brush-foam-guide.html",
+      "title": "Family Car Snow Tools: Ice Scraper vs Snow Brush vs Foam Head",
+      "description": "Choose a family car snow-removal tool by matching an ice scraper, snow brush or foam head to the real job, vehicle reach, storage, compatibility, safe clearing sequence, and no-buy test.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-car-snow-removal-tools.webp",
+        "https://mradventuredad.com/assets/images/photos/family-car-snow-removal-tools.webp",
+        "../assets/images/photos/family-car-snow-removal-tools.webp"
+      ]
+    },
+    {
+      "file": "guides/family-charging-station-multiport-power-strip-dock-guide.html",
+      "title": "Family Charging Stations: Multiport Charger vs Power Strip vs Dock—and the Compatibility Card",
+      "description": "Choose a family charging station by device inputs, shared output, cables, safety certification, recalls and placement—not by port count alone.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-charging-station-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/family-charging-station-categories.webp",
+        "../assets/images/photos/family-charging-station-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/family-claim-check-one-headline-20-minute-lesson.html",
+      "title": "The 20-Minute Family Claim Check: One Headline, Three Questions, No Sharing",
+      "description": "Teach school-age kids to pause before sharing with an adult-led source, evidence and date check, a clearly fictional practice case and a five-minute offline alternative.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-claim-check-desk.webp",
+        "https://mradventuredad.com/assets/images/photos/family-claim-check-desk.webp",
+        "../assets/images/photos/family-claim-check-desk.webp"
+      ]
+    },
+    {
+      "file": "guides/family-coat-pocket-reset-20-minute-system.html",
+      "title": "The 20-Minute Family Coat-Pocket Reset: Empty, Sort, Reload, Stop",
+      "description": "Run a no-spend 20-minute coat-pocket reset with five sorting zones, privacy and medication boundaries, one safe reload card, and a low-energy version.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-coat-pocket-reset.webp",
+        "https://mradventuredad.com/assets/images/photos/family-coat-pocket-reset.webp",
+        "../assets/images/photos/family-coat-pocket-reset.webp"
+      ]
+    },
+    {
+      "file": "guides/family-day-trip-cooler-guide.html",
+      "title": "The Family Day-Trip Cooler Guide: Soft, Hard, Backpack, or Skip It?",
+      "description": "Choose the right family day-trip cooler by trip type, carry distance and food plan—then pack it to keep perishable food at 40°F or below.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-cooler.webp",
+        "https://mradventuredad.com/assets/images/photos/family-cooler.webp",
+        "../assets/images/photos/family-cooler.webp",
+        "../assets/images/family-cooler-decision.svg"
+      ]
+    },
+    {
+      "file": "guides/family-day-trip-snack-containers-box-cup-pouch-guide.html",
+      "title": "Family Day-Trip Snack Containers: Divided Box vs Screw-Top Cup vs Reusable Pouch",
+      "description": "Choose family snack containers by food, temperature control, closure, cleaning and bag fit—not matching sets or leakproof marketing.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-snack-container-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/family-snack-container-categories.webp",
+        "../assets/images/photos/family-snack-container-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/family-day-trip-system.html",
+      "title": "The family day-trip system that keeps everyone moving",
+      "description": "A simple family day-trip system for timing, snacks, weather, backup plans and easier weekends.",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/A%20Straight%20Shot%20Down%20Route%2014A%2C%20Town%20of%20Seneca%2C%20New%20York%20-%2020220311.jpg?width=1800"
+      ]
+    },
+    {
+      "file": "guides/family-dry-bag-roll-top-zippered-phone-pouch-guide.html",
+      "title": "Family Dry Bags: Roll-Top vs Zippered vs Phone Pouch—and the Dry-Run Rule",
+      "description": "Compare roll-top dry bags, zippered gear pouches and phone pouches by closure, claim, volume, access and failure—and run a dry test before trusting gear.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-dry-bag-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/family-dry-bag-categories.webp",
+        "../assets/images/photos/family-dry-bag-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/family-emergency-contact-card-drill-20-minutes.html",
+      "title": "The 20-Minute Family Emergency Contact Card Drill: Read, Call, Carry, Update",
+      "description": "Build and practice a minimal family emergency contact card with school-age kids using FEMA’s collect-share-practice model, privacy limits and a no-phone backup.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-emergency-contact-card-drill.webp",
+        "https://mradventuredad.com/assets/images/photos/family-emergency-contact-card-drill.webp",
+        "../assets/images/photos/family-emergency-contact-card-drill.webp"
+      ]
+    },
+    {
+      "file": "guides/family-energyguide-label-check-25-minute-activity.html",
+      "title": "The 25-Minute Family EnergyGuide Label Check: Compare One Appliance, Buy Nothing",
+      "description": "Teach school-age kids to read one EnergyGuide label in 25 minutes by separating energy use, estimated cost, comparison range and ENERGY STAR—without shopping or predicting the utility bill.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-energyguide-label-check.webp",
+        "https://mradventuredad.com/assets/images/photos/family-energyguide-label-check.webp",
+        "../assets/images/photos/family-energyguide-label-check.webp"
+      ]
+    },
+    {
+      "file": "guides/family-field-sketch-kit-pouch-case-clipboard-guide.html",
+      "title": "Family Field Sketch Kits: Zipper Pouch vs Hard Case vs Clipboard—and the Ten-Item Cap",
+      "description": "Choose a compact family field sketch kit by writing surface, tool control, weather, carry and cleanup, with pouch, hard-case, clipboard and no-buy options.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-field-sketch-kit-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/family-field-sketch-kit-categories.webp",
+        "../assets/images/photos/family-field-sketch-kit-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/family-first-aid-kit-guide.html",
+      "title": "The Family Adventure First-Aid Kit: Build It Around the Day",
+      "description": "Build a practical family first-aid kit for local outings, road trips and longer trail days—without mistaking a stuffed pouch for training or judgment.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-first-aid.webp",
+        "https://mradventuredad.com/assets/images/photos/family-first-aid.webp",
+        "../assets/images/photos/family-first-aid.webp"
+      ]
+    },
+    {
+      "file": "guides/family-foil-boat-load-lab-25-minute-activity.html",
+      "title": "The 25-Minute Family Foil-Boat Load Lab: Change One Shape, Count the Washers",
+      "description": "Run a controlled 25-minute foil-boat buoyancy lab with equal foil sheets, identical washers, one shape change, a six-test evidence card and a dry low-energy version.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-foil-boat-load-lab.webp",
+        "https://mradventuredad.com/assets/images/photos/family-foil-boat-load-lab.webp",
+        "../assets/images/photos/family-foil-boat-load-lab.webp"
+      ]
+    },
+    {
+      "file": "guides/family-folding-wagon-guide.html",
+      "title": "Family Folding Wagons: Pull Wagon vs Utility Cart—and When to Carry It",
+      "description": "Choose a family folding wagon by passenger approval, terrain, steering, brakes, folded size, capacity and venue rules—with a practical no-buy carry test.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-folding-wagon.webp",
+        "https://mradventuredad.com/assets/images/photos/family-folding-wagon.webp",
+        "../assets/images/photos/family-folding-wagon.webp"
+      ]
+    },
+    {
+      "file": "guides/family-foley-sound-effects-lab-30-minutes.html",
+      "title": "The 30-Minute Family Foley Lab: Make Six Movie Sounds Without Posting",
+      "description": "Make six practical movie-style sound effects with household objects using a silent scene, cue sheet, two takes and a private playback—no posting or special gear.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-foley-sound-lab.webp",
+        "https://mradventuredad.com/assets/images/photos/family-foley-sound-lab.webp",
+        "../assets/images/photos/family-foley-sound-lab.webp"
+      ]
+    },
+    {
+      "file": "guides/family-food-allergy-day-trip-plan.html",
+      "title": "The Family Food-Allergy Day-Trip Plan: Labels, Two Meals, Medicine, and the Exit",
+      "description": "A clinician-plan-first system for labels, cross-contact questions, two safe meals, prescribed medicine, adult roles and a clean exit on family outings.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-food-allergy-day-trip-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/family-food-allergy-day-trip-plan.webp",
+        "../assets/images/photos/family-food-allergy-day-trip-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/family-gear-model-serial-number-log-25-minute-plan.html",
+      "title": "The 25-Minute Family Gear Label Log: Photograph Five Model Numbers, Store Them Privately",
+      "description": "Make a private family gear record in 25 minutes by photographing five manufacturer labels, separating model from serial numbers, linking manuals and recall pages, and setting privacy and update rules.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-gear-serial-number-log.webp",
+        "https://mradventuredad.com/assets/images/photos/family-gear-serial-number-log.webp",
+        "../assets/images/photos/family-gear-serial-number-log.webp"
+      ]
+    },
+    {
+      "file": "guides/family-grocery-receipt-detective-25-minute-math-activity.html",
+      "title": "The 25-Minute Family Receipt Detective: Add Three Items, Compare One Unit Price",
+      "description": "Use a made-up or redacted grocery receipt for a free family math activity: add three lines, separate totals from unit prices, compare two sizes and explain the decision.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-receipt-detective-kit.webp",
+        "https://mradventuredad.com/assets/images/photos/family-receipt-detective-kit.webp",
+        "../assets/images/photos/family-receipt-detective-kit.webp"
+      ]
+    },
+    {
+      "file": "guides/family-hand-warmers-air-activated-snap-disc-rechargeable-guide.html",
+      "title": "Family Hand Warmers: Air-Activated vs Snap-Disc vs Rechargeable—and the Recall Gate",
+      "description": "Compare air-activated, snap-disc and rechargeable hand warmers by control, reuse, carry and child safety, with a current CPSC recall-first buying protocol.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-hand-warmer-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/family-hand-warmer-categories.webp",
+        "../assets/images/photos/family-hand-warmer-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/family-headlamps-flashlights-lanterns.html",
+      "title": "Family Headlamps: Rechargeable vs AAA—and When a Flashlight or Lantern Is Better",
+      "description": "Choose family headlamps, flashlights and camp lanterns by task, fit, battery system, controls, runtime and water resistance—with a no-buy lighting protocol.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-lighting.webp",
+        "https://mradventuredad.com/assets/images/photos/family-lighting.webp",
+        "../assets/images/photos/family-lighting.webp",
+        "../assets/images/family-lighting-system.svg"
+      ]
+    },
+    {
+      "file": "guides/family-hearing-protection-earmuffs-earplugs.html",
+      "title": "Family Hearing Protection: Earmuffs vs Earplugs—and Why NRR Is Not a Fit Test",
+      "description": "Choose family hearing protection for concerts, sports and loud events by fit, NRR labeling, comfort, communication and consistent use—not marketing claims.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-hearing-protection.webp",
+        "https://mradventuredad.com/assets/images/photos/family-hearing-protection.webp",
+        "../assets/images/photos/family-hearing-protection.webp"
+      ]
+    },
+    {
+      "file": "guides/family-hiking-daypack-guide.html",
+      "title": "The Family Hiking Daypack Guide: Carry Enough Without Carrying Everything",
+      "description": "Choose and pack a family hiking daypack by route, weather and responsibility, with three realistic loadouts, safety essentials, fit checks and honest buying tradeoffs.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-hiking-daypack.webp",
+        "https://mradventuredad.com/assets/images/photos/family-hiking-daypack.webp",
+        "../assets/images/photos/family-hiking-daypack.webp",
+        "../assets/images/family-hiking-daypack-loadouts.svg"
+      ]
+    },
+    {
+      "file": "guides/family-home-board-games-cooperative-strategy-dexterity-guide.html",
+      "title": "Family Board Games for Home: Cooperative vs Strategy vs Dexterity—and the Teach-Time Test",
+      "description": "Choose a family board game by reading load, waiting time, real player count, teach time and cleanup—not box hype. Includes a 45-minute home game-night plan.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-home-board-game-formats.webp",
+        "https://mradventuredad.com/assets/images/photos/family-home-board-game-formats.webp",
+        "../assets/images/photos/family-home-board-game-formats.webp"
+      ]
+    },
+    {
+      "file": "guides/family-home-draft-hunt-20-minute-no-flame-activity.html",
+      "title": "The 20-Minute Family Draft Hunt: Tissue Strips, Four Rooms, Zero Flames, No Repairs Tonight",
+      "description": "Run a safe no-spend home draft hunt with tissue strips, a four-room map, no smoke or flame, no electrical or combustion work, and a clear professional-help gate.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-home-draft-hunt.webp",
+        "https://mradventuredad.com/assets/images/photos/family-home-draft-hunt.webp",
+        "../assets/images/photos/family-home-draft-hunt.webp"
+      ]
+    },
+    {
+      "file": "guides/family-home-fire-escape-drill-20-minute-plan.html",
+      "title": "The 20-Minute Family Home Fire Escape Drill: Draw, Walk, Meet, Reset",
+      "description": "Build and practice a calm family home fire escape plan in 20 minutes using two ways out, an outside meeting place and current USFA guidance.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-fire-escape-drill-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/family-fire-escape-drill-plan.webp",
+        "../assets/images/photos/family-fire-escape-drill-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/family-home-utility-map-20-minute-adults-operate.html",
+      "title": "The 20-Minute Family Home-Utility Map: Kids Point, Adults Operate",
+      "description": "Make a simple family home-utility map in 20 minutes: mark safe observation points, exits and contacts while keeping gas, electrical and water operation adult- or professional-only.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-home-utility-map.webp",
+        "https://mradventuredad.com/assets/images/photos/family-home-utility-map.webp",
+        "../assets/images/photos/family-home-utility-map.webp"
+      ]
+    },
+    {
+      "file": "guides/family-hotel-fire-escape-plan.html",
+      "title": "The Family Hotel Fire-Escape Plan: Two Exits, Shoes, Keys, Go",
+      "description": "A five-minute family hotel and vacation-rental fire plan covering two exits, door counts, alarms, room keys, shoes, stairs and mobility needs.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-hotel-fire-escape-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/family-hotel-fire-escape-plan.webp",
+        "../assets/images/photos/family-hotel-fire-escape-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/family-hotel-room-system.html",
+      "title": "The Family Hotel Room System: Sleep, Gear, and a Fast Morning Exit",
+      "description": "A practical hotel-room system for families covering booking, bed layouts, sleep, charging, pool gear, food, safety, bed-bug checks and a fast morning exit.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-hotel-room.webp",
+        "https://mradventuredad.com/assets/images/photos/family-hotel-room.webp",
+        "../assets/images/photos/family-hotel-room.webp",
+        "../assets/images/family-hotel-room-system.svg"
+      ]
+    },
+    {
+      "file": "guides/family-hydration-gear-guide.html",
+      "title": "Family Hydration Gear: Bottles, Reservoirs and the Water Plan",
+      "description": "Choose family hydration gear by route, weather, refill access and cleaning reality—not one universal bottle count or an expensive new system.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-hydration.webp",
+        "https://mradventuredad.com/assets/images/photos/family-hydration.webp",
+        "../assets/images/photos/family-hydration.webp"
+      ]
+    },
+    {
+      "file": "guides/family-ice-melt-test-25-minute-winter-break-activity.html",
+      "title": "The 25-Minute Family Ice-Melt Test: Three Cups, One Variable, No Salt on Food",
+      "description": "A no-spend winter-break science activity for school-age kids: compare three ice cups, change one variable, record the result and clean up without turning salt into a snack.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-ice-melt-test.webp",
+        "https://mradventuredad.com/assets/images/photos/family-ice-melt-test.webp",
+        "../assets/images/photos/family-ice-melt-test.webp"
+      ]
+    },
+    {
+      "file": "guides/family-jigsaw-puzzles-piece-size-table-fit-guide.html",
+      "title": "Family Jigsaw Puzzles: Measure the Table Before You Count the Pieces",
+      "description": "Choose a family jigsaw by age label, piece size, image detail and finished dimensions, with a measured workspace card, no-buy trial and honest category tradeoffs.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-jigsaw-table-fit.webp",
+        "https://mradventuredad.com/assets/images/photos/family-jigsaw-table-fit.webp",
+        "../assets/images/photos/family-jigsaw-table-fit.webp"
+      ]
+    },
+    {
+      "file": "guides/family-laundry-care-label-sort-25-minute-lesson.html",
+      "title": "The 25-Minute Family Laundry Label Sort: Read Five Garments, Wash Nothing",
+      "description": "Teach kids to read five clothing care labels, sort by the strictest instruction, check pockets, and stop before detergent or machines enter the lesson.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-laundry-label-sort.webp",
+        "https://mradventuredad.com/assets/images/photos/family-laundry-label-sort.webp",
+        "../assets/images/photos/family-laundry-label-sort.webp"
+      ]
+    },
+    {
+      "file": "guides/family-library-night-45-minute-plan.html",
+      "title": "The 45-Minute Family Library Night: One Mission, One Bag, Leave on Time",
+      "description": "A practical, low-cost family library-night plan with current-hours checks, one shared mission, holds, browsing limits, checkout and a home fallback.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-library-night.webp",
+        "https://mradventuredad.com/assets/images/photos/family-library-night.webp",
+        "../assets/images/photos/family-library-night.webp"
+      ]
+    },
+    {
+      "file": "guides/family-location-trackers-bluetooth-gps-watch-phone.html",
+      "title": "Family Location Trackers: Bluetooth Tag vs GPS Watch vs Phone—and What They Cannot Promise",
+      "description": "Compare Bluetooth item tags, cellular GPS watches, phone sharing and ID bands by coverage, battery, privacy, school rules and real lost-child limits.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-location-tracker-options.webp",
+        "https://mradventuredad.com/assets/images/photos/family-location-tracker-options.webp",
+        "../assets/images/photos/family-location-tracker-options.webp"
+      ]
+    },
+    {
+      "file": "guides/family-lost-kid-plan.html",
+      "title": "The Family Lost-Kid Plan: What Children Should Do Before You Get Separated",
+      "description": "A calm lost-child plan for zoos, fairs, museums and trips: arrival photo, help points, contact practice, meeting rules and the adult response.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-lost-kid-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/family-lost-kid-plan.webp",
+        "../assets/images/photos/family-lost-kid-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/family-medicine-away-from-home-plan.html",
+      "title": "The Family Medicine Away-From-Home Plan: Pack, Lock, List, Return",
+      "description": "A practical family medication travel system covering original containers, adult control, storage, refrigeration, written lists, time zones and a return-home reset.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-medicine-away-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/family-medicine-away-plan.webp",
+        "../assets/images/photos/family-medicine-away-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/family-motion-sickness-car-plan.html",
+      "title": "The Family Car-Sickness Plan: Prevent, Prepare, Recover",
+      "description": "A calm family car-sickness plan using evidence-based behavioral steps, a simple cleanup kit, medication boundaries, safe stops and recovery decisions.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-motion-sickness-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/family-motion-sickness-plan.webp",
+        "../assets/images/photos/family-motion-sickness-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/family-museum-day-system.html",
+      "title": "The Family Museum Day System: Pick Three, Eat Early, Leave Before the Crash",
+      "description": "A practical family museum plan covering tickets, three exhibit priorities, food, sensory needs, gift shops, photos, accessibility and a clean exit.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-museum-day.webp",
+        "https://mradventuredad.com/assets/images/photos/family-museum-day.webp",
+        "../assets/images/photos/family-museum-day.webp"
+      ]
+    },
+    {
+      "file": "guides/family-nature-journal-notebook-clipboard-photo-log-guide.html",
+      "title": "Family Nature Journaling: Notebook vs Clipboard vs Photo Log—and the 30-Minute Look-Again Rule",
+      "description": "Turn the existing nature-observation habit into a repeatable family field journal: compare a notebook, clipboard and private photo log, then use one subject and one look-again rule.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-nature-journal-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/family-nature-journal-categories.webp",
+        "../assets/images/photos/family-nature-journal-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/family-nature-observation-kit-magnifier-bug-viewer-macro-lens.html",
+      "title": "Family Nature Observation Kit: Magnifying Glass vs Bug Viewer vs Phone Macro Lens",
+      "description": "Choose a family nature-observation tool by age, subject and ethics, with honest tradeoffs for magnifiers, bug viewers and phone macro lenses.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-nature-observation-kit.webp",
+        "https://mradventuredad.com/assets/images/photos/family-nature-observation-kit.webp",
+        "../assets/images/photos/family-nature-observation-kit.webp"
+      ]
+    },
+    {
+      "file": "guides/family-neighborhood-cleanup-30-minute-one-bag-plan.html",
+      "title": "The 30-Minute Family Neighborhood Cleanup: One Bag, One Safe Block, No Heroics",
+      "description": "Run a no-spend 30-minute family litter cleanup with a safe site, adult hazard scan, one-bag limit, clear stop list, Cityline reporting and bad-weather backups.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-block-cleanup-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/family-block-cleanup-plan.webp",
+        "../assets/images/photos/family-block-cleanup-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/family-no-cell-service-day-trip-plan.html",
+      "title": "The Family No-Service Day-Trip Plan: Maps, Meeting Points, and the Turnaround Rule",
+      "description": "Prepare a family day trip for weak or absent cell service with offline maps, written details, meeting points, check-ins, power and a firm turnaround rule.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-no-cell-service-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/family-no-cell-service-plan.webp",
+        "../assets/images/photos/family-no-cell-service-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/family-noaa-weather-radio-same-hand-crank-guide.html",
+      "title": "Family NOAA Weather Radios: SAME vs Basic vs Hand-Crank",
+      "description": "Choose a NOAA Weather Radio by alert behavior, SAME filtering, backup power, reception and a monthly test—not survival-gadget marketing.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-weather-radio-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/family-weather-radio-categories.webp",
+        "../assets/images/photos/family-weather-radio-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/family-oral-history-interview-30-minute-no-posting-plan.html",
+      "title": "The 30-Minute Family Oral-History Interview: Five Questions, No Posting",
+      "description": "Run a respectful 30-minute family oral-history interview with five questions, explicit recording consent, a private file and a simple fact-checking habit.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-oral-history-interview.webp",
+        "https://mradventuredad.com/assets/images/photos/family-oral-history-interview.webp",
+        "../assets/images/photos/family-oral-history-interview.webp"
+      ]
+    },
+    {
+      "file": "guides/family-outdoor-weather-cutoff-plan.html",
+      "title": "The Family Outdoor Weather Cutoff Plan: Go, Shorten, or Leave",
+      "description": "A practical family weather decision framework for lightning, heat, air quality, wind and flooding—with check times, exit triggers, packing and backups.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-weather-decision.webp",
+        "https://mradventuredad.com/assets/images/photos/family-weather-decision.webp",
+        "../assets/images/photos/family-weather-decision.webp"
+      ]
+    },
+    {
+      "file": "guides/family-outing-load-calculator-carry-wagon-leave-it.html",
+      "title": "The Family Outing Load Calculator: Carry It, Cart It, or Leave It",
+      "description": "Use an editable family outing load calculator to total gear, test the route and decide whether to carry it, use a cargo cart or leave weight at home.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-outing-load-calculator.webp",
+        "https://mradventuredad.com/assets/images/photos/family-outing-load-calculator.webp",
+        "../assets/images/photos/family-outing-load-calculator.webp"
+      ]
+    },
+    {
+      "file": "guides/family-packing-cubes-pouches-compression-guide.html",
+      "title": "Family Packing Cubes: Choose Mesh, Wipe-Clean Pouches or Compression by the Job",
+      "description": "Choose family packing cubes with a no-buy-first bag-fit test, honest mesh-versus-pouch-versus-compression tradeoffs, airline and luggage checks, kid labels, and a practical pack-and-return system.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-packing-cube-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/family-packing-cube-categories.webp",
+        "../assets/images/photos/family-packing-cube-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/family-pantry-date-label-check-25-minute-plan.html",
+      "title": "The 25-Minute Family Pantry Date Check: Read the Label, Inspect the Package, Waste Less",
+      "description": "Run a safe, no-spend pantry date-label check with adult-only package inspection, USDA and FDA guidance, keep/use-soon/adult-check zones, allergen boundaries, and a hard 25-minute stop.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-pantry-date-check.webp",
+        "https://mradventuredad.com/assets/images/photos/family-pantry-date-check.webp",
+        "../assets/images/photos/family-pantry-date-check.webp"
+      ]
+    },
+    {
+      "file": "guides/family-parking-lot-plan.html",
+      "title": "The Family Parking-Lot Plan: Unload, Regroup, and Leave Together",
+      "description": "A practical family parking-lot routine for unloading, regrouping, crossing, loading, backing and preventing a child from being left or trapped in a vehicle.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-parking-lot-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/family-parking-lot-plan.webp",
+        "../assets/images/photos/family-parking-lot-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/family-photo-scavenger-hunt-30-minute-no-posting-plan.html",
+      "title": "The 30-Minute Family Photo Scavenger Hunt: Six Clues, Zero Posting",
+      "description": "Run a no-spend family photo scavenger hunt with six visual clues, one-device rules, a privacy check, a five-photo edit and an indoor backup.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-photo-scavenger-hunt.webp",
+        "https://mradventuredad.com/assets/images/photos/family-photo-scavenger-hunt.webp",
+        "../assets/images/photos/family-photo-scavenger-hunt.webp"
+      ]
+    },
+    {
+      "file": "guides/family-picnic-seating-blanket-chair-stadium-seat.html",
+      "title": "Family Picnic Seating: Blanket vs Camp Chair vs Stadium Seat",
+      "description": "Choose family picnic seating by venue rules, carry distance, ground conditions, child fit and exit speed—with blanket, camp-chair, stadium-seat and no-buy options.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-picnic-seating.webp",
+        "https://mradventuredad.com/assets/images/photos/family-picnic-seating.webp",
+        "../assets/images/photos/family-picnic-seating.webp"
+      ]
+    },
+    {
+      "file": "guides/family-portable-tire-inflator-guide.html",
+      "title": "Family Tire Inflators: 12V vs Cordless vs Foot Pump—and the Pressure-Gauge Rule",
+      "description": "Choose a portable tire inflator by vehicle pressure, power source, reach, duty cycle and failure mode, with safe family-trip setup and a no-buy option.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-portable-tire-inflators.webp",
+        "https://mradventuredad.com/assets/images/photos/family-portable-tire-inflators.webp",
+        "../assets/images/photos/family-portable-tire-inflators.webp"
+      ]
+    },
+    {
+      "file": "guides/family-power-banks-car-chargers.html",
+      "title": "Family Power Banks: 5,000 vs 10,000 vs 20,000 mAh—and the Car-Charger Option",
+      "description": "Choose a family power bank or car charger by phone demand, watt-hours, ports, cable standards, travel rules, heat and recall checks—with a practical no-buy option.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-power-bank.webp",
+        "https://mradventuredad.com/assets/images/photos/family-power-bank.webp",
+        "../assets/images/photos/family-power-bank.webp",
+        "../assets/images/family-power-plan.svg"
+      ]
+    },
+    {
+      "file": "guides/family-power-outage-drill-20-minutes.html",
+      "title": "The 20-Minute Family Power-Outage Drill: Lights, Fridge, Phones, CO, Stop",
+      "description": "Run a calm 20-minute family power-outage drill covering safe light, phones, fridge timing, carbon monoxide boundaries, medical needs and a clear stop rule—without touching live electrical equipment.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-power-outage-drill.webp",
+        "https://mradventuredad.com/assets/images/photos/family-power-outage-drill.webp",
+        "../assets/images/photos/family-power-outage-drill.webp"
+      ]
+    },
+    {
+      "file": "guides/family-rain-gear-guide.html",
+      "title": "Family Rain Gear: Jackets vs Ponchos vs Packable Shells",
+      "description": "Choose family rain gear by trip, weather and child independence, with honest jacket-versus-poncho tradeoffs, fit checks, packing systems and a no-buy option.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-rain-gear.webp",
+        "https://mradventuredad.com/assets/images/photos/family-rain-gear.webp",
+        "../assets/images/photos/family-rain-gear.webp",
+        "../assets/images/family-rain-gear-decision.svg"
+      ]
+    },
+    {
+      "file": "guides/family-recipe-scaling-25-minute-math-lab.html",
+      "title": "The 25-Minute Family Recipe-Scaling Lab: Double Three Lines, Cook Nothing",
+      "description": "Teach recipe scaling with three fictional ingredient lines, fraction tiles, a doubling rule, a checked answer key, and no food, heat, knives, allergens, or cleanup.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-recipe-scaling-lab.webp",
+        "https://mradventuredad.com/assets/images/photos/family-recipe-scaling-lab.webp",
+        "../assets/images/photos/family-recipe-scaling-lab.webp"
+      ]
+    },
+    {
+      "file": "guides/family-roadside-breakdown-plan.html",
+      "title": "The Family Roadside-Breakdown Plan: Get Clear, Stay Buckled, Call for Help",
+      "description": "A practical family response for a disabled vehicle: reach the safest available position, protect children, communicate location, summon help and avoid roadside repair traps.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-roadside-breakdown.webp",
+        "https://mradventuredad.com/assets/images/photos/family-roadside-breakdown.webp",
+        "../assets/images/photos/family-roadside-breakdown.webp"
+      ]
+    },
+    {
+      "file": "guides/family-roadside-visibility-kit-triangles-led-beacons-flares-guide.html",
+      "title": "Family Roadside Visibility Kits: Reflective Triangles vs LED Beacons vs Flares",
+      "description": "Choose a family roadside visibility kit without fake safety claims: compare reflective triangles, amber LED beacons and flares, then build a safer decision order.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-roadside-visibility-kit.webp",
+        "https://mradventuredad.com/assets/images/photos/family-roadside-visibility-kit.webp",
+        "../assets/images/photos/family-roadside-visibility-kit.webp"
+      ]
+    },
+    {
+      "file": "guides/family-roof-cargo-box-bag-basket-guide.html",
+      "title": "Family Roof Cargo: Box vs Bag vs Basket—and the Weakest-Limit Rule",
+      "description": "Choose family roof cargo by vehicle limits, rack fit, weather protection, hatch clearance and loading behavior—not advertised cubic feet alone.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-roof-cargo-options.webp",
+        "https://mradventuredad.com/assets/images/photos/family-roof-cargo-options.webp",
+        "../assets/images/photos/family-roof-cargo-options.webp"
+      ]
+    },
+    {
+      "file": "guides/family-room-measure-estimate-draw-25-minute-activity.html",
+      "title": "The 25-Minute Family Room-Measure Challenge: Estimate Six Things, Draw One Simple Plan",
+      "description": "Run a no-spend family measurement activity: estimate six ordinary objects, measure safely in centimeters, compare the error, and draw one simple not-to-scale room plan.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-room-measure-challenge.webp",
+        "https://mradventuredad.com/assets/images/photos/family-room-measure-challenge.webp",
+        "../assets/images/photos/family-room-measure-challenge.webp"
+      ]
+    },
+    {
+      "file": "guides/family-rubber-band-sound-lab-20-minute-activity.html",
+      "title": "The 20-Minute Rubber-Band Sound Lab: Change One Thing, Pluck Once, Write It Down",
+      "description": "Run a no-spend rubber-band sound experiment with a tissue box, three bands, two pencils and a simple change-one-variable table, plus eye, allergy, noise and sibling-safety gates.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-rubber-band-sound-lab.webp",
+        "https://mradventuredad.com/assets/images/photos/family-rubber-band-sound-lab.webp",
+        "../assets/images/photos/family-rubber-band-sound-lab.webp"
+      ]
+    },
+    {
+      "file": "guides/family-sideline-blankets-fleece-wool-insulated-guide.html",
+      "title": "Family Sideline Blankets: Fleece vs Wool-Blend vs Packable Insulated—and the Wet-Bench Test",
+      "description": "Choose a non-electric family sideline blanket by weather, packed bulk, wet-bench behavior, care and venue rules—not vague warmth claims.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-sideline-blanket-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/family-sideline-blanket-categories.webp",
+        "../assets/images/photos/family-sideline-blanket-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/family-stargazing-20-minute-backyard-reset.html",
+      "title": "The 20-Minute Family Stargazing Reset: One Direction, One Pattern, Then Go Inside",
+      "description": "Run a no-spend 20-minute backyard stargazing plan for school-age kids: scout in daylight, choose one direction, find one sky pattern, protect night vision, and stop before everyone freezes.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-stargazing-reset.webp",
+        "https://mradventuredad.com/assets/images/photos/family-stargazing-reset.webp",
+        "../assets/images/photos/family-stargazing-reset.webp"
+      ]
+    },
+    {
+      "file": "guides/family-stop-motion-story-30-minute-twelve-moves-no-posting.html",
+      "title": "30-Minute Family Stop-Motion Story: 12 Moves, One Object, No Posting",
+      "description": "Make a finishable stop-motion story with one household object, 12 small moves, 24 photos, a steady phone and a no-posting privacy rule. No app purchase required.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-stop-motion-30-minute-no-posting.webp",
+        "https://mradventuredad.com/assets/images/photos/family-stop-motion-30-minute-no-posting.webp",
+        "../assets/images/photos/family-stop-motion-30-minute-no-posting.webp"
+      ]
+    },
+    {
+      "file": "guides/family-sun-protection-guide.html",
+      "title": "Family Sun Protection: Sunscreen vs UPF Clothing vs Shade",
+      "description": "Build a family sun-protection system using the UV Index, timing, shade, clothing, hats, sunglasses and correctly labeled sunscreen—with honest buying tradeoffs.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-sun-protection.webp",
+        "https://mradventuredad.com/assets/images/photos/family-sun-protection.webp",
+        "../assets/images/photos/family-sun-protection.webp",
+        "../assets/images/family-sun-protection-stack.svg"
+      ]
+    },
+    {
+      "file": "guides/family-three-object-mini-museum-30-minute-activity.html",
+      "title": "The 30-Minute Family Mini Museum: Choose Three Objects, Write Honest Labels, Give a Two-Minute Tour",
+      "description": "Build a no-spend three-object family mini museum in 30 minutes using Smithsonian-style close looking, evidence-based labels, a two-minute tour and an easy low-energy version.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-three-object-mini-museum.webp",
+        "https://mradventuredad.com/assets/images/photos/family-three-object-mini-museum.webp",
+        "../assets/images/photos/family-three-object-mini-museum.webp"
+      ]
+    },
+    {
+      "file": "guides/family-tick-check-removal-plan.html",
+      "title": "The Family Tick-Check Plan: Before, During, and After the Trail",
+      "description": "A calm family protocol for tick prevention, full-body checks, clothing and gear, correct removal, symptom monitoring and medical-care boundaries.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-tick-check-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/family-tick-check-plan.webp",
+        "../assets/images/photos/family-tick-check-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/family-time-capsule-30-minute-no-burial-plan.html",
+      "title": "The 30-Minute Family Time Capsule: Copy, Label, Store—Don’t Bury It",
+      "description": "Build a no-spend family time capsule using copies, consent, a contents list and stable indoor storage—without burying originals, batteries or private data.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-time-capsule-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/family-time-capsule-plan.webp",
+        "../assets/images/photos/family-time-capsule-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/family-travel-bags-rolling-carry-on-duffel-backpack.html",
+      "title": "Family Travel Bags: Rolling Carry-On vs Duffel vs Backpack—and the Shared-Bag Trap",
+      "description": "Choose family travel bags by transport, dimensions, carrying distance, access and ownership—with rolling carry-on, duffel, backpack and no-buy options.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-travel-bags.webp",
+        "https://mradventuredad.com/assets/images/photos/family-travel-bags.webp",
+        "../assets/images/photos/family-travel-bags.webp"
+      ]
+    },
+    {
+      "file": "guides/family-travel-games-guide.html",
+      "title": "Family Travel Games: Cards vs Magnetic Games vs a Tablet—and the No-Buy Kit",
+      "description": "Choose family travel games by trip type, age, motion tolerance, noise, cleanup and lost-piece risk—with card, magnetic, screen and no-buy options.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-travel-games.webp",
+        "https://mradventuredad.com/assets/images/photos/family-travel-games.webp",
+        "../assets/images/photos/family-travel-games.webp"
+      ]
+    },
+    {
+      "file": "guides/family-two-way-radios-frs-gmrs-phone-range-guide.html",
+      "title": "Family Two-Way Radios: FRS vs GMRS vs Phones—and the Range Reality",
+      "description": "Choose family two-way radios by legal service, real terrain, controls, batteries and a home range test. Compare FRS, licensed GMRS and phones without fantasy mileage.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-two-way-radio-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/family-two-way-radio-categories.webp",
+        "../assets/images/photos/family-two-way-radio-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/family-visual-timers-analog-digital-app-transition-guide.html",
+      "title": "Family Visual Timers: Analog Disk vs Digital Countdown vs the Phone You Already Own",
+      "description": "Choose a family visual timer by the transition job, display, controls, sound, placement and child setup—not novelty. Includes an honest no-buy phone option.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-visual-timer-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/family-visual-timer-categories.webp",
+        "../assets/images/photos/family-visual-timer-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/family-walkie-talkie-guide.html",
+      "title": "Family Walkie-Talkies: FRS vs GMRS, Real Range, and What to Buy",
+      "description": "Choose family walkie-talkies by legal radio service, terrain, battery system and trip plan, with FRS-versus-GMRS rules, honest range limits, kid protocols and a no-buy option.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-radios.webp",
+        "https://mradventuredad.com/assets/images/photos/family-radios.webp",
+        "../assets/images/photos/family-radios.webp",
+        "../assets/images/family-radio-decision.svg"
+      ]
+    },
+    {
+      "file": "guides/family-walking-visibility-gear-reflective-vest-bands-clip-light.html",
+      "title": "Family Walking Visibility Gear: Reflective Vest vs Bands vs Clip Light—and the Route Rule",
+      "description": "Compare reflective vests, motion-marking bands and clip lights for family walks, with route rules, fit checks, tradeoffs and what not to buy.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-walk-visibility-gear.webp",
+        "https://mradventuredad.com/assets/images/photos/family-walk-visibility-gear.webp",
+        "../assets/images/photos/family-walk-visibility-gear.webp"
+      ]
+    },
+    {
+      "file": "guides/family-weather-map-read-20-minute-fronts-high-low-activity.html",
+      "title": "The 20-Minute Family Weather-Map Read: One Front, One High or Low, Zero Forecasting",
+      "description": "Read one official NOAA weather map with kids in 20 minutes: timestamp, high or low, one front, one observation and one forecast-source boundary. No purchase needed.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-weather-map-read.webp",
+        "https://mradventuredad.com/assets/images/photos/family-weather-map-read.webp",
+        "../assets/images/photos/family-weather-map-read.webp"
+      ]
+    },
+    {
+      "file": "guides/family-wet-gear-entryway-boot-tray-mat-rack-guide.html",
+      "title": "Family Wet-Gear Entryway: Boot Tray vs Absorbent Mat vs Drying Rack",
+      "description": "Build a wet-gear landing zone by comparing a boot tray, absorbent mat and freestanding rack, then test the drip path, floor compatibility, airflow, cleaning, storage, and no-buy setup.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-wet-gear-entryway-system.webp",
+        "https://mradventuredad.com/assets/images/photos/family-wet-gear-entryway-system.webp",
+        "../assets/images/photos/family-wet-gear-entryway-system.webp"
+      ]
+    },
+    {
+      "file": "guides/family-wildlife-encounter-distance-plan.html",
+      "title": "The Family Wildlife-Encounter Plan: Stop, Group Up, Back Away",
+      "description": "A practical family wildlife protocol for trails, roads and picnics: stop, group children, create distance, secure food, follow local rules and report problems.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-wildlife-distance-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/family-wildlife-distance-plan.webp",
+        "../assets/images/photos/family-wildlife-distance-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/family-winter-car-floor-mats-liners-trays-fit-guide.html",
+      "title": "Family Winter Car Floor Mats: Vehicle-Specific Liners vs Trim-to-Fit Mats vs Boot Trays—and the Pedal Gate",
+      "description": "Choose winter car floor protection without creating a pedal hazard. Compare vehicle-specific liners, trim-to-fit mats and removable boot trays by exact fit, retention, cleanup and passenger-zone use.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-winter-car-floor-mat-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/family-winter-car-floor-mat-categories.webp",
+        "../assets/images/photos/family-winter-car-floor-mat-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/family-winter-footwear-traction-studs-coils-trail-spikes-guide.html",
+      "title": "Family Winter Footwear Traction: Pavement Studs vs Coils vs Trail Spikes—and the Child-Fit Gate",
+      "description": "Choose family winter footwear traction by surface, exact boot fit and manufacturer limits. Compare low-profile pavement studs, coils and chain-and-spike trail devices, with a strict child-fit gate.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-winter-traction-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/family-winter-traction-categories.webp",
+        "../assets/images/photos/family-winter-traction-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/fillmore-glen-state-park-with-kids.html",
+      "title": "Fillmore Glen State Park With Kids: Call First, Then Pick One Route",
+      "description": "Plan Fillmore Glen State Park with kids using a call-first trail-status gate, a lower-park fallback, current hours, restrooms, pets, fees and gorge safety.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/fillmore-glen-call-first-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/fillmore-glen-call-first-family-plan.webp",
+        "../assets/images/photos/fillmore-glen-call-first-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/finger-lakes-rainy-day-plan.html",
+      "title": "The Finger Lakes Rainy-Day Family Plan",
+      "description": "A flexible Finger Lakes rainy-day plan that combines one indoor anchor, one weather window, a good meal and a low-stress backup for families.",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/Canadice%20Lake%20in%20the%20Finger%20Lakes.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/A%20Straight%20Shot%20Down%20Route%2014A%2C%20Town%20of%20Seneca%2C%20New%20York%20-%2020220311.jpg?width=1800"
+      ]
+    },
+    {
+      "file": "guides/first-cave-tour-with-kids-readiness-plan.html",
+      "title": "First Cave Tour With Kids: The Four-Gate Readiness Plan",
+      "description": "Use a four-gate cave-tour readiness plan for darkness, sound, walking and exits, with a timed home rehearsal and a current Howe Caverns worked example.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/first-cave-tour-readiness.webp",
+        "https://mradventuredad.com/assets/images/photos/first-cave-tour-readiness.webp",
+        "../assets/images/photos/first-cave-tour-readiness.webp"
+      ]
+    },
+    {
+      "file": "guides/first-fishing-trip-with-kids.html",
+      "title": "Your Kid's First Fishing Trip",
+      "description": "Plan a child's first fishing trip around easy access, short duration, simple tackle, safe casting, snacks and success beyond catching a fish.",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kids%20Fishing%20Day%20%285164952980%29.jpg?width=1600",
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kids%20Fishing%20Day%20%285164952980%29.jpg?width=1600"
+      ]
+    },
+    {
+      "file": "guides/first-ski-day-with-kids.html",
+      "title": "Your Kid's First Ski Day",
+      "description": "Plan a child's first ski day with rentals, clothing, lessons, food, warm-up breaks, realistic goals and an exit before cold and fatigue win.",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/Alta%20ski%20lessons%20-%20Feb%2021%2C%202011.jpg?width=1800",
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/Alta%20ski%20lessons%20-%20Feb%2021%2C%202011.jpg?width=1800"
+      ]
+    },
+    {
+      "file": "guides/flashlight-shadow-lab-30-minute-family-science.html",
+      "title": "The 30-Minute Flashlight Shadow Lab: Move the Light, Measure the Change",
+      "description": "Run a no-spend flashlight shadow experiment with school-age kids using one light, one object, a screen and a simple prediction-measure-explain protocol.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-flashlight-shadow-lab.webp",
+        "https://mradventuredad.com/assets/images/photos/family-flashlight-shadow-lab.webp",
+        "../assets/images/photos/family-flashlight-shadow-lab.webp"
+      ]
+    },
+    {
+      "file": "guides/fort-ontario-with-kids.html",
+      "title": "Fort Ontario With Kids: The Short History Day That Leaves Room for the Lake",
+      "description": "A practical Fort Ontario family day from Syracuse with current 2026 hours and admission, a focused museum route, lake views, picnic logistics, accessibility, pets and backups.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/fort-ontario.webp",
+        "https://mradventuredad.com/assets/images/photos/fort-ontario.webp",
+        "../assets/images/photos/fort-ontario.webp",
+        "../assets/images/fort-ontario-family-plan.svg"
+      ]
+    },
+    {
+      "file": "guides/fort-stanwix-with-kids.html",
+      "title": "Fort Stanwix With Kids: The Free History Day That Fits in Two Hours",
+      "description": "A current Fort Stanwix family plan with free admission, variable indoor hours, accessibility, Junior Ranger, pet, food and loud-demonstration guidance.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/fort-stanwix-national-monument.webp",
+        "https://mradventuredad.com/assets/images/photos/fort-stanwix-national-monument.webp",
+        "../assets/images/photos/fort-stanwix-national-monument.webp"
+      ]
+    },
+    {
+      "file": "guides/ganondagan-state-historic-site-with-kids.html",
+      "title": "Ganondagan With Kids: Gallery First, Longhouse Second, Then Choose One Trail",
+      "description": "Plan a respectful Ganondagan family visit with current hours and admission, a gallery-first route, Bark Longhouse timing, one-trail decision, access questions, and a clean weather backup.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/ganondagan-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/ganondagan-family-plan.webp",
+        "../assets/images/photos/ganondagan-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/great-bear-recreation-area-with-kids-apple-trail-plan.html",
+      "title": "Great Bear Recreation Area With Kids: Start on Apple Trail, Carry the Map, Quit Before the Maze",
+      "description": "A practical Great Bear Recreation Area family plan: free dawn-to-dusk access, Apple Trail first, map checks, bridges, dogs, winter rules and honest backups.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/great-bear-family-trail-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/great-bear-family-trail-plan.webp",
+        "../assets/images/photos/great-bear-family-trail-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/great-swamp-conservancy-with-kids.html",
+      "title": "Great Swamp Conservancy With Kids: Walk One Loop, Check the Mud, Leave the Bird Blind Quiet",
+      "description": "Plan a low-pressure Great Swamp Conservancy family walk with a one-loop route, dawn-to-dusk trail check, mud and weather gates, quiet bird-blind rules, and an honest turnaround plan.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/great-swamp-conservancy-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/great-swamp-conservancy-family-plan.webp",
+        "../assets/images/photos/great-swamp-conservancy-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/green-lakes-state-park-with-kids.html",
+      "title": "Green Lakes State Park With Kids: A No-Stress Syracuse Day Plan",
+      "description": "A realistic Green Lakes State Park family plan with current 2026 hours, fees, swimming, boat rentals, trails, food, accessibility, pet rules and backups.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/green-lakes.webp",
+        "https://mradventuredad.com/assets/images/photos/green-lakes.webp",
+        "../assets/images/photos/green-lakes.webp",
+        "../assets/images/green-lakes-family-day-plan.svg"
+      ]
+    },
+    {
+      "file": "guides/h-lee-white-maritime-museum-oswego-with-kids.html",
+      "title": "H. Lee White Maritime Museum With Kids: Main Building First, Vessels Only When Open",
+      "description": "Plan a focused family visit to Oswego’s H. Lee White Maritime Museum with current hours and admission, a 90-minute main-building route, vessel-season and accessibility gates, food and parking questions, and a harbor-weather backup.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/h-lee-white-maritime-museum-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/h-lee-white-maritime-museum-family-plan.webp",
+        "../assets/images/photos/h-lee-white-maritime-museum-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/harriet-tubman-national-historical-park-with-kids.html",
+      "title": "Harriet Tubman National Historical Park With Kids: Two Sites, One Reserved Tour",
+      "description": "A practical family plan for Harriet Tubman sites in Auburn, with current tour reservations, hours, fees, access, parking, pets, weather and a focused itinerary.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/harriet-tubman-church-auburn.webp",
+        "https://mradventuredad.com/assets/images/photos/harriet-tubman-church-auburn.webp",
+        "../assets/images/photos/harriet-tubman-church-auburn.webp"
+      ]
+    },
+    {
+      "file": "guides/highland-forest-with-kids.html",
+      "title": "Highland Forest With Kids: The Short-Trail Day Before the Big Loop",
+      "description": "A practical Highland Forest family day with current hours, free hiking, short-trail timing, dog and bike rules, weather backups and a safe fall plan.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/highland-forest-visitor-center.webp",
+        "https://mradventuredad.com/assets/images/photos/highland-forest-visitor-center.webp",
+        "../assets/images/photos/highland-forest-visitor-center.webp"
+      ]
+    },
+    {
+      "file": "guides/howe-caverns-with-kids.html",
+      "title": "Howe Caverns With Kids: The Underground Day That Respects the Stairs",
+      "description": "A practical Howe Caverns family day with the 90-minute traditional tour, 139 stairs, 52-degree cave, ticket rules, accessibility limits, packing and backups.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/howe-caverns.webp",
+        "https://mradventuredad.com/assets/images/photos/howe-caverns.webp",
+        "../assets/images/photos/howe-caverns.webp"
+      ]
+    },
+    {
+      "file": "guides/iroquois-museum-with-kids.html",
+      "title": "Iroquois Museum With Kids: Art First, Nature Trail Second",
+      "description": "Plan an Iroquois Museum family visit in Howes Cave with current 2026 hours, admission, age fit, a focused gallery route, nature-trail option and honest logistics.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/iroquois-museum-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/iroquois-museum-family-plan.webp",
+        "../assets/images/photos/iroquois-museum-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/kids-bike-helmet-fit-certification-guide.html",
+      "title": "Kids’ Bike Helmets: Fit, Certification, and the Replacement Decision",
+      "description": "Choose and fit a child’s bicycle helmet by current certification, head measurement, coverage, strap adjustment, riding use and replacement guidance.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/kids-bicycle-helmet-fit.webp",
+        "https://mradventuredad.com/assets/images/photos/kids-bicycle-helmet-fit.webp",
+        "../assets/images/photos/kids-bicycle-helmet-fit.webp"
+      ]
+    },
+    {
+      "file": "guides/kids-booster-seat-high-back-backless-harness-guide.html",
+      "title": "Kids’ Booster Seats: High-Back vs Backless vs Harnessed—and the Belt-Fit Rule",
+      "description": "Compare high-back and backless boosters with harnessed combination seats by child readiness, belt fit, vehicle support, instructions, recalls and real trip use.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/kids-booster-seat-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/kids-booster-seat-categories.webp",
+        "../assets/images/photos/kids-booster-seat-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/kids-camera-simple-digital-instant-rugged-guide.html",
+      "title": "Cameras for Kids: Simple Digital vs Instant Print vs Rugged—and the Privacy Check",
+      "description": "Choose a camera for a school-age child by photo path, durability, recurring cost, battery, privacy and adult handoff—not megapixels or toy-camera hype.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/kids-camera-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/kids-camera-categories.webp",
+        "../assets/images/photos/kids-camera-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/kids-fall-trail-layers-base-fleece-insulation-shell-guide.html",
+      "title": "Kids’ Fall Trail Layers: Base Layer vs Fleece vs Insulation vs Shell",
+      "description": "Build a flexible kids’ fall hiking clothing system with a base layer, fleece, optional insulation and shell—plus fit checks, tradeoffs and what not to buy.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/kids-fall-trail-layer-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/kids-fall-trail-layer-categories.webp",
+        "../assets/images/photos/kids-fall-trail-layer-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/kids-first-hike-guide.html",
+      "title": "Your Kid's First Real Hike",
+      "description": "Plan a child's first real hike with the right distance, terrain, snacks, clothing, pacing, turnaround rule and a simple trail mission.",
+      "images": []
+    },
+    {
+      "file": "guides/kids-hiking-footwear-trail-runner-shoe-boot.html",
+      "title": "Kids’ Hiking Footwear: Trail Runner vs Hiking Shoe vs Boot—and the Fit-First Rule",
+      "description": "Choose kids’ hiking footwear by fit, terrain, weather, drying time and real use—not ankle height, waterproof labels or adult preferences alone.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/kids-hiking-footwear-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/kids-hiking-footwear-categories.webp",
+        "../assets/images/photos/kids-hiking-footwear-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/kids-hiking-gloves-fleece-shell-insulated-guide.html",
+      "title": "Kids’ Hiking Gloves: Fleece vs Shell Mittens vs Insulated Gloves—and the Grip Test",
+      "description": "Choose kids’ hiking gloves by wet-weather protection, warmth, dexterity, cuff fit and the real grip test—not a vague temperature rating.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/kids-hiking-glove-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/kids-hiking-glove-categories.webp",
+        "../assets/images/photos/kids-hiking-glove-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/kids-hiking-socks-wool-synthetic-cotton-guide.html",
+      "title": "Kids’ Hiking Socks: Wool Blend vs Synthetic vs Cotton—and the Shoe-Fit Check",
+      "description": "Compare kids' hiking socks by fiber, thickness, drying, fit and shoe volume, then use a no-hike fit check before buying multiples.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/kids-hiking-sock-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/kids-hiking-sock-categories.webp",
+        "../assets/images/photos/kids-hiking-sock-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/kids-ice-skates-figure-hockey-adjustable-fit-guide.html",
+      "title": "Kids’ Ice Skates: Rent First, Then Compare Figure, Hockey and Adjustable—and Test the Heel",
+      "description": "Choose kids’ ice skates with a rental-first plan, exact maker sizing, thin socks, heel and ankle checks, category tradeoffs, helmet guidance, and a safe drying routine.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/kids-ice-skate-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/kids-ice-skate-categories.webp",
+        "../assets/images/photos/kids-ice-skate-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/kids-insulated-food-jars-10-14-16-ounce-guide.html",
+      "title": "Kids’ Insulated Food Jars: 10 oz vs 14 oz vs 16 oz—and the Temperature Check",
+      "description": "Choose a kids’ insulated food jar by realistic portion, opening, lid, loaded weight and verified hot-food temperature—not marketing hours.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/kids-insulated-food-jar-sizes.webp",
+        "https://mradventuredad.com/assets/images/photos/kids-insulated-food-jar-sizes.webp",
+        "../assets/images/photos/kids-insulated-food-jar-sizes.webp"
+      ]
+    },
+    {
+      "file": "guides/kids-rain-boots-tall-chelsea-insulated-guide.html",
+      "title": "Kids’ Rain Boots: Tall vs Chelsea vs Insulated—and the Fit/Dry Rule",
+      "description": "Choose kids’ rain boots by puddle depth, walking time, fit and drying reality—not color. Compare tall, Chelsea and insulated categories honestly.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/kids-rain-boots-category-guide.webp",
+        "https://mradventuredad.com/assets/images/photos/kids-rain-boots-category-guide.webp",
+        "../assets/images/photos/kids-rain-boots-category-guide.webp"
+      ]
+    },
+    {
+      "file": "guides/kids-ski-goggles-youth-otg-low-light-fit-guide.html",
+      "title": "Kids’ Ski Goggles: Youth Fit, OTG or Low-Light—Start With the Helmet Test",
+      "description": "Choose kids’ ski goggles by helmet interface, face seal, glasses fit and lens conditions before color, with youth, OTG and low-light tradeoffs and an honest indoor fit test.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/kids-ski-goggles-fit-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/kids-ski-goggles-fit-categories.webp",
+        "../assets/images/photos/kids-ski-goggles-fit-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/kids-ski-helmets-hard-shell-in-mold-fit-replacement-guide.html",
+      "title": "Kids’ Ski Helmets: Hard-Shell vs In-Mold, the Goggle Gap, and the Replace-It Gate",
+      "description": "Choose a kids’ ski or snowboard helmet by snow-sport certification, current head fit, goggle interface, manufacturer instructions and replacement history—not color or growth room.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/kids-ski-helmet-fit-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/kids-ski-helmet-fit-categories.webp",
+        "../assets/images/photos/kids-ski-helmet-fit-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/kids-sleds-saucer-toboggan-steering-guide.html",
+      "title": "Kids’ Sleds: Saucer vs Toboggan vs Steering Sled—and the Hill Gate",
+      "description": "Choose a kids’ sled by rider fit, passenger limit, control, hill hazards, recall status and carrying reality—not speed claims or a snowy product photo.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/kids-sled-category-hill-gate.webp",
+        "https://mradventuredad.com/assets/images/photos/kids-sled-category-hill-gate.webp",
+        "../assets/images/photos/kids-sled-category-hill-gate.webp"
+      ]
+    },
+    {
+      "file": "guides/kids-sleeping-bag-temperature-rating-fit-fill-guide.html",
+      "title": "Kids’ Sleeping Bags: Ratings, Fit, Fill and the Pad-First Rule",
+      "description": "Choose a kids’ sleeping bag without treating a temperature number as a promise: compare fit, shape, fill, zipper, pad and a full home sleep test.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/kids-sleeping-bag-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/kids-sleeping-bag-categories.webp",
+        "../assets/images/photos/kids-sleeping-bag-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/kids-snow-pants-bibs-waist-one-piece-guide.html",
+      "title": "Kids’ Snow Pants: Bibs vs Waist Pants vs One-Piece Suits",
+      "description": "Choose kids’ snow pants by real use, fit, boot overlap, bathroom independence and drying plan—not vague warmth claims or room-to-grow optimism.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/kids-snow-pants-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/kids-snow-pants-categories.webp",
+        "../assets/images/photos/kids-snow-pants-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/kids-snowshoes-molded-adjustable-frame-fit-guide.html",
+      "title": "Kids’ Snowshoes: Rent First, Then Match the Binding, Load and Trail",
+      "description": "Choose kids’ snowshoes with a rental-first fit test, exact maker load range, boot-and-binding check, molded-versus-frame tradeoffs, trail rules, and a short first-walk plan.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/kids-snowshoe-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/kids-snowshoe-categories.webp",
+        "../assets/images/photos/kids-snowshoe-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/kids-trekking-poles-adjustable-fixed-folding-guide.html",
+      "title": "Kids’ Trekking Poles: Adjustable vs Fixed vs Folding—and When to Skip Them",
+      "description": "Choose trekking poles for a child by usable length, lock security, grip, weight, terrain and supervision—and know when poles add complexity instead of help.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/kids-trekking-poles.webp",
+        "https://mradventuredad.com/assets/images/photos/kids-trekking-poles.webp",
+        "../assets/images/photos/kids-trekking-poles.webp"
+      ]
+    },
+    {
+      "file": "guides/kids-winter-boots-pac-snow-hiking-guide.html",
+      "title": "Kids’ Winter Boots: Pac Boot vs Snow Boot vs Winter Hiker—and the Sock Test",
+      "description": "Choose kids’ winter boots by activity, sock fit, moisture, closure, traction, drying and maker instructions—not insulation numbers or room to grow.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/kids-winter-boot-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/kids-winter-boot-categories.webp",
+        "../assets/images/photos/kids-winter-boot-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/kids-winter-gaiters-low-mid-knee-high-boot-seal-guide.html",
+      "title": "Kids’ Winter Gaiters: Low vs Mid-Calf vs Knee-High—and the Boot-Seal Test",
+      "description": "Choose kids’ winter gaiters by snow depth, boot fit, calf closure, instep strap and the exact maker chart. Compare low, mid-calf and knee-high coverage honestly.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/kids-winter-gaiter-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/kids-winter-gaiter-categories.webp",
+        "../assets/images/photos/kids-winter-gaiter-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/kids-winter-hats-beanie-earflap-balaclava-fit-guide.html",
+      "title": "Kids’ Winter Hats: Beanie vs Earflap vs Balaclava—and the Helmet Check",
+      "description": "Choose a child’s winter hat with a no-buy fit test comparing beanies, earflap hats and balaclavas, plus moisture, drawstring, visibility, helmet-manual and return checks.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/kids-winter-hat-categories.webp",
+        "https://mradventuredad.com/assets/images/photos/kids-winter-hat-categories.webp",
+        "../assets/images/photos/kids-winter-hat-categories.webp"
+      ]
+    },
+    {
+      "file": "guides/labrador-hollow-boardwalk-with-kids.html",
+      "title": "Labrador Hollow With Kids: Walk the 0.4-Mile Boardwalk, Then Choose One Add-On",
+      "description": "Plan a finishable Labrador Hollow family visit with the 0.4-mile accessible boardwalk first, one optional add-on, three separate parking areas, seasonal restroom limits, and official DEC rules.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/labrador-hollow-boardwalk-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/labrador-hollow-boardwalk-plan.webp",
+        "../assets/images/photos/labrador-hollow-boardwalk-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/lake-george-with-kids.html",
+      "title": "Lake George with kids: build a better day",
+      "description": "A practical Lake George family day plan with water, views, food and flexible backup options.",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lake%20George%20aerial%20view%202025.jpg?width=1800"
+      ]
+    },
+    {
+      "file": "guides/lake-placid-family-weekend.html",
+      "title": "A Lake Placid Family Weekend Without Overplanning",
+      "description": "A flexible Lake Placid family weekend with village time, one outdoor anchor, Olympic history, meal planning and weather backups.",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lake%20Placid%20-%20Mirror%20Lake.jpg?width=1800",
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lake%20Placid%20-%20Mirror%20Lake.jpg?width=1800"
+      ]
+    },
+    {
+      "file": "guides/letchworth-state-park-with-kids.html",
+      "title": "Letchworth State Park With Kids: The Overlook-First Day That Skips the Marathon",
+      "description": "A realistic Letchworth State Park family day from Syracuse with the right entrance, waterfalls, overlooks, 2026 fees and hours, food, restrooms, pets, accessibility and backups.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/letchworth-upper-falls.webp",
+        "https://mradventuredad.com/assets/images/photos/letchworth-upper-falls.webp",
+        "../assets/images/photos/letchworth-upper-falls.webp",
+        "../assets/images/letchworth-overlook-family-plan.svg"
+      ]
+    },
+    {
+      "file": "guides/lime-hollow-nature-center-with-kids.html",
+      "title": "Lime Hollow Nature Center With Kids: Visitor Center, Art Trail, Then Stop",
+      "description": "Plan Lime Hollow Nature Center with kids using the visitor center, accessible trail and Art Trail, with current hours, closures, pet rules and access checks.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/lime-hollow-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/lime-hollow-family-plan.webp",
+        "../assets/images/photos/lime-hollow-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/living-room-picnic-30-minute-family-plan.html",
+      "title": "The 30-Minute Living-Room Picnic: No Shopping, One Cleanup Rule",
+      "description": "Turn an ordinary meal into a 30-minute, no-shopping living-room picnic with a one-blanket boundary, simple food plan and fast cleanup.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-living-room-picnic.webp",
+        "https://mradventuredad.com/assets/images/photos/family-living-room-picnic.webp",
+        "../assets/images/photos/family-living-room-picnic.webp"
+      ]
+    },
+    {
+      "file": "guides/montezuma-national-wildlife-refuge-with-kids.html",
+      "title": "Montezuma National Wildlife Refuge With Kids: The Wildlife Drive Day That Stays Flexible",
+      "description": "A practical Montezuma National Wildlife Refuge family plan built around the Wildlife Drive, visitor center, short walks, seasonal closures, food and backups.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/montezuma-refuge.webp",
+        "https://mradventuredad.com/assets/images/photos/montezuma-refuge.webp",
+        "../assets/images/photos/montezuma-refuge.webp"
+      ]
+    },
+    {
+      "file": "guides/moss-island-with-kids.html",
+      "title": "Moss Island With Kids: Lock 17, Rocky Trail and Turnaround Plan",
+      "description": "Plan a supervised Moss Island and Lock 17 family visit with the safer Seeley Street approach, a 75-minute route, rocky-trail limits, facilities and a firm turnaround.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/moss-island-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/moss-island-family-plan.webp",
+        "../assets/images/photos/moss-island-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/most-syracuse-with-kids.html",
+      "title": "The MOST With Kids: A Three-Zone Syracuse Museum Day",
+      "description": "A practical MOST Syracuse family itinerary with current hours, admission, parking, food, sensory and accessibility details, ExploraDome choices and an early exit plan.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/most-syracuse-exterior.webp",
+        "https://mradventuredad.com/assets/images/photos/most-syracuse-exterior.webp",
+        "../assets/images/photos/most-syracuse-exterior.webp"
+      ]
+    },
+    {
+      "file": "guides/multigenerational-family-day-trip-plan.html",
+      "title": "The Multigenerational Family Day-Trip Plan: Kids, Grandparents, and One Pace",
+      "description": "Plan a day trip with kids and grandparents around access, seating, food, restrooms, pace, weather and a clean early exit without treating anyone as cargo.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/multigenerational-family-day-trip.webp",
+        "https://mradventuredad.com/assets/images/photos/multigenerational-family-day-trip.webp",
+        "../assets/images/photos/multigenerational-family-day-trip.webp"
+      ]
+    },
+    {
+      "file": "guides/museum-of-the-earth-with-kids.html",
+      "title": "Museum of the Earth With Kids: A 90-Minute Fossil Mission",
+      "description": "Plan a focused Museum of the Earth visit with kids: current hours and admission, mastodon and whale stops, sensory options, food rules and a clean exit.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/museum-of-the-earth-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/museum-of-the-earth-family-plan.webp",
+        "../assets/images/photos/museum-of-the-earth-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/national-baseball-hall-of-fame-with-kids-three-hour-plan.html",
+      "title": "National Baseball Hall of Fame With Kids: Three Hours, Three Floors, One Cooperstown Reset",
+      "description": "A practical Cooperstown family plan for the National Baseball Hall of Fame: current hours, ticket gates, a three-hour route, food and restroom logistics, and a winter backup.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/national-baseball-hall-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/national-baseball-hall-family-plan.webp",
+        "../assets/images/photos/national-baseball-hall-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/neighborhood-sound-map-20-minute-family-activity.html",
+      "title": "The 20-Minute Neighborhood Sound Map: Sit, Listen, Draw What You Hear",
+      "description": "Run a free 20-minute family sound-map activity for ages 6–12 with paper, pencils, one safe listening spot and an indoor low-energy backup.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-neighborhood-sound-map.webp",
+        "https://mradventuredad.com/assets/images/photos/family-neighborhood-sound-map.webp",
+        "../assets/images/photos/family-neighborhood-sound-map.webp"
+      ]
+    },
+    {
+      "file": "guides/new-york-state-museum-albany-with-kids.html",
+      "title": "New York State Museum With Kids: Pick Three Galleries, Eat Before the Crash, Treat the Carousel as a Bonus",
+      "description": "Plan a finishable New York State Museum day from Syracuse with current hours, free admission, parking and bag rules, a three-gallery route, food timing, access notes and a carousel backup.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/new-york-state-museum-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/new-york-state-museum-family-plan.webp",
+        "../assets/images/photos/new-york-state-museum-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/niagara-falls-with-kids.html",
+      "title": "Niagara Falls With Kids: A Two-Day Plan",
+      "description": "A practical Niagara Falls family itinerary with viewpoints, one immersive attraction, realistic walking, weather layers, meal timing and a calmer second day.",
+      "images": []
+    },
+    {
+      "file": "guides/northeast-classic-car-museum-with-kids-three-room-plan.html",
+      "title": "Northeast Classic Car Museum With Kids: Pick Three Rooms, Use the Sit-In Cars, Leave Before the Exhaustion",
+      "description": "Plan a finishable Northeast Classic Car Museum visit from Syracuse with current hours, admission, touch rules, accessibility, a three-room route and family backups.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/northeast-classic-car-museum-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/northeast-classic-car-museum-family-plan.webp",
+        "../assets/images/photos/northeast-classic-car-museum-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/old-erie-canal-state-historic-park-with-kids.html",
+      "title": "Old Erie Canal State Historic Park With Kids: Pick a 60-Minute Out-and-Back",
+      "description": "Plan a short Old Erie Canal State Historic Park walk with a map-first access gate, a 30-minute turnaround, canal-history prompts and honest facility checks.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/old-erie-canal-family-out-and-back.webp",
+        "https://mradventuredad.com/assets/images/photos/old-erie-canal-family-out-and-back.webp",
+        "../assets/images/photos/old-erie-canal-family-out-and-back.webp"
+      ]
+    },
+    {
+      "file": "guides/one-night-camping-with-kids.html",
+      "title": "One-Night Camping With Kids: The Smart First Trip",
+      "description": "A one-night family camping plan covering campsite choice, sleep, food, weather, bathroom logistics, kid jobs and the fastest route home if needed.",
+      "images": []
+    },
+    {
+      "file": "guides/one-on-one-dad-day.html",
+      "title": "The One-on-One Dad Day",
+      "description": "Plan meaningful one-on-one time with a child using one shared activity, one child-led choice, low pressure and a repeatable ritual.",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/Father%20and%20son%20fishing%20little%20boy%20helps%20his%20father%20to%20fish.jpg?width=1600",
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/Father%20and%20son%20fishing%20little%20boy%20helps%20his%20father%20to%20fish.jpg?width=1600"
+      ]
+    },
+    {
+      "file": "guides/onondaga-creekwalk-inner-harbor-with-kids.html",
+      "title": "Onondaga Creekwalk With Kids: Start at Inner Harbor, Turn at 30 Minutes, Check Flood Closures First",
+      "description": "Plan a one-hour Onondaga Creekwalk outing from Syracuse Inner Harbor with official parking choices, a 30-minute turnaround, road-crossing rules, flood checks, weather backups and realistic family logistics.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/onondaga-creekwalk-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/onondaga-creekwalk-family-plan.webp",
+        "../assets/images/photos/onondaga-creekwalk-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/onondaga-historical-museum-with-kids-three-exhibit-plan.html",
+      "title": "Onondaga Historical Museum With Kids: Pick Three Exhibits, Bring $5 for Adults, Leave the Research Center for Another Day",
+      "description": "Plan a finishable Onondaga Historical Museum visit with current hours, admission, downtown parking, accessible-entry notes, three exhibit choices and family backups.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/onondaga-historical-museum-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/onondaga-historical-museum-family-plan.webp",
+        "../assets/images/photos/onondaga-historical-museum-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/onondaga-lake-park-with-kids.html",
+      "title": "Onondaga Lake Park With Kids: Pick One Zone, Then Add the Trail",
+      "description": "Plan Onondaga Lake Park with kids around Wegmans Landing, one short trail segment, restrooms, bikes, dogs, closures and an easy weather pivot.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/onondaga-lake-park-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/onondaga-lake-park-family-plan.webp",
+        "../assets/images/photos/onondaga-lake-park-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/paper-airplane-distance-lab-25-minute-family-stem.html",
+      "title": "The 25-Minute Paper-Airplane Distance Lab: Three Throws, One Change, Better Evidence",
+      "description": "Run a no-spend paper-airplane distance lab with school-age kids using one safe launch lane, two designs, three throws each and a simple median result.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-paper-airplane-distance-lab.webp",
+        "https://mradventuredad.com/assets/images/photos/family-paper-airplane-distance-lab.webp",
+        "../assets/images/photos/family-paper-airplane-distance-lab.webp"
+      ]
+    },
+    {
+      "file": "guides/paper-bridge-load-test-25-minute-family-stem.html",
+      "title": "The 25-Minute Paper Bridge Load Test: Fold, Predict, Measure, Improve",
+      "description": "Run a no-spend paper bridge challenge with school-age kids using equal spans, small safe loads, a simple results table and one redesign round.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-paper-bridge-load-test.webp",
+        "https://mradventuredad.com/assets/images/photos/family-paper-bridge-load-test.webp",
+        "../assets/images/photos/family-paper-bridge-load-test.webp"
+      ]
+    },
+    {
+      "file": "guides/paper-helicopter-30-minute-family-flight-lab.html",
+      "title": "The 30-Minute Paper Helicopter Lab: Change One Thing, Drop Again",
+      "description": "Build and test a paper helicopter in 30 minutes using one safe drop zone, three timed trials and one changed variable, with a low-energy option.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-paper-helicopter-lab.webp",
+        "https://mradventuredad.com/assets/images/photos/family-paper-helicopter-lab.webp",
+        "../assets/images/photos/family-paper-helicopter-lab.webp"
+      ]
+    },
+    {
+      "file": "guides/pratts-falls-with-kids.html",
+      "title": "Pratt’s Falls With Kids: The Waterfall Day That Stops Before the Long Loop",
+      "description": "A current Pratt’s Falls family plan with hours, admission, trail and dog rules, picnic logistics, weather backups and a clean two-hour itinerary.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/pratts-falls.webp",
+        "https://mradventuredad.com/assets/images/photos/pratts-falls.webp",
+        "../assets/images/photos/pratts-falls.webp"
+      ]
+    },
+    {
+      "file": "guides/road-trip-packing-system.html",
+      "title": "The Family Road-Trip Packing System",
+      "description": "A family road-trip packing system using zones, day bags, permanent car gear, kid ownership and a final departure check that prevents avoidable chaos.",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/A%20Straight%20Shot%20Down%20Route%2014A%2C%20Town%20of%20Seneca%2C%20New%20York%20-%2020220311.jpg?width=1800",
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/A%20Straight%20Shot%20Down%20Route%2014A%2C%20Town%20of%20Seneca%2C%20New%20York%20-%2020220311.jpg?width=1800"
+      ]
+    },
+    {
+      "file": "guides/rochester-museum-science-center-with-kids.html",
+      "title": "Rochester Museum & Science Center With Kids: Two Floors, Lunch, Then One More",
+      "description": "Plan a realistic Rochester Museum & Science Center day with a two-floor route, current admission and parking checks, a lunch hinge, and a separate planetarium decision.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/rochester-science-museum-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/rochester-science-museum-family-plan.webp",
+        "../assets/images/photos/rochester-science-museum-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/rogers-environmental-education-center-with-kids.html",
+      "title": "Rogers Environmental Education Center With Kids: Ponds First, One Short Loop",
+      "description": "Plan Rogers Environmental Education Center with kids using the trout ponds, one short trail loop and current hours, access, pet and weather checks.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/rogers-center-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/rogers-center-family-plan.webp",
+        "../assets/images/photos/rogers-center-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/rosamond-gifford-zoo-with-kids.html",
+      "title": "Rosamond Gifford Zoo With Kids: The Two-Loop Day That Leaves Before the Crash",
+      "description": "A practical Rosamond Gifford Zoo family itinerary with current hours, admission, parking, food, accessibility, sensory supports, pet rules and weather backups.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/rosamond-gifford-zoo.webp",
+        "https://mradventuredad.com/assets/images/photos/rosamond-gifford-zoo.webp",
+        "../assets/images/photos/rosamond-gifford-zoo.webp"
+      ]
+    },
+    {
+      "file": "guides/salmon-river-falls-with-kids.html",
+      "title": "Salmon River Falls With Kids: Take the 0.2-Mile Overlook Trail and Skip the Gorge",
+      "description": "Plan a family visit to Salmon River Falls with the accessible 0.2-mile overlook trail, hard cliff and high-water rules, realistic timing, weather gates, pet notes, and a low-energy fallback.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/salmon-river-falls-family-overlook-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/salmon-river-falls-family-overlook-plan.webp",
+        "../assets/images/photos/salmon-river-falls-family-overlook-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/salmon-river-fish-hatchery-with-kids.html",
+      "title": "Salmon River Fish Hatchery With Kids: Watch One Life Stage, Ask Three Questions, Leave",
+      "description": "Plan a free, focused family visit to New York’s Salmon River Fish Hatchery in Altmar, with current-season checks, a 75-minute observation route, access and restroom questions, and a bad-weather fallback.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/salmon-river-hatchery-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/salmon-river-hatchery-family-plan.webp",
+        "../assets/images/photos/salmon-river-hatchery-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/sapsucker-woods-with-kids.html",
+      "title": "Sapsucker Woods With Kids: Watch First, Walk the Wilson Loop Second",
+      "description": "Plan a quiet family visit to Cornell’s Sapsucker Woods with a 90-minute observation route, Wilson Trail decision, current hours, access, food and weather checks.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/sapsucker-woods-birding-kit.webp",
+        "https://mradventuredad.com/assets/images/photos/sapsucker-woods-birding-kit.webp",
+        "../assets/images/photos/sapsucker-woods-birding-kit.webp"
+      ]
+    },
+    {
+      "file": "guides/saratoga-national-historical-park-with-kids.html",
+      "title": "Saratoga National Historical Park With Kids: The Four-Stop Battlefield Drive",
+      "description": "Plan a realistic Saratoga National Historical Park day with kids: visitor center, four tour-road stops, seasonal checks, access notes and an easy exit.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/saratoga-battlefield-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/saratoga-battlefield-family-plan.webp",
+        "../assets/images/photos/saratoga-battlefield-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/seven-day-family-backyard-rain-log.html",
+      "title": "The Seven-Day Family Rain Log: Measure One Place, Chase Zero Storms",
+      "description": "Run a seven-day family rain log with one gauge, one observation time, a simple record card and a strict thunder rule—without claiming official data.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/seven-day-family-rain-log.webp",
+        "https://mradventuredad.com/assets/images/photos/seven-day-family-rain-log.webp",
+        "../assets/images/photos/seven-day-family-rain-log.webp"
+      ]
+    },
+    {
+      "file": "guides/seven-night-family-moon-observation-log.html",
+      "title": "The Seven-Night Family Moon Log: Ten Minutes Outside, No Telescope",
+      "description": "Start a seven-night family Moon log with ten-minute observations, a simple record card, cloud and low-energy backups, and no telescope required.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-seven-night-moon-log.webp",
+        "https://mradventuredad.com/assets/images/photos/family-seven-night-moon-log.webp",
+        "../assets/images/photos/family-seven-night-moon-log.webp"
+      ]
+    },
+    {
+      "file": "guides/sew-four-hole-button-with-kids-family-repair-lesson.html",
+      "title": "Sew a Button With Kids: Practice on Scrap, Repair One Shirt, Count the Needle Back",
+      "description": "Teach one supervised clothing-repair skill with a scrap-first button lesson, clear adult jobs, a four-hole stitch plan and a counted-tool cleanup.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/family-four-hole-button-repair.webp",
+        "https://mradventuredad.com/assets/images/photos/family-four-hole-button-repair.webp",
+        "../assets/images/photos/family-four-hole-button-repair.webp"
+      ]
+    },
+    {
+      "file": "guides/seward-house-museum-with-kids.html",
+      "title": "Seward House With Kids: Book the Tour, Check the Stairs, Keep One Question",
+      "description": "Plan a focused Seward House Museum family visit in Auburn with current tour booking, admission, parking, first-floor access and a low-energy alternative.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/seward-house-tour-planning.webp",
+        "https://mradventuredad.com/assets/images/photos/seward-house-tour-planning.webp",
+        "../assets/images/photos/seward-house-tour-planning.webp"
+      ]
+    },
+    {
+      "file": "guides/skanonh-great-law-of-peace-center-with-kids.html",
+      "title": "Skä•noñh Center With Kids: One Greeting, Three Stories, One Lake Walk",
+      "description": "Plan a respectful 90-minute family visit to the Skä•noñh – Great Law of Peace Center, with current-hours checks, a three-story route, access questions, an optional Onondaga Lake walk, and low-energy backup.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/skanonh-cultural-center-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/skanonh-cultural-center-family-plan.webp",
+        "../assets/images/photos/skanonh-cultural-center-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/stone-quarry-hill-art-park-with-kids.html",
+      "title": "Stone Quarry Hill Art Park With Kids: A 90-Minute Gravel Loop and Art-Stop Plan",
+      "description": "Plan a realistic family visit to Stone Quarry Hill Art Park near Cazenovia with the gravel loop, Secret Garden option, toilets, dog rules and weather backup.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/stone-quarry-art-park-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/stone-quarry-art-park-family-plan.webp",
+        "../assets/images/photos/stone-quarry-art-park-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/stony-brook-state-park-with-kids.html",
+      "title": "Stony Brook State Park With Kids: Lower Gorge Out-and-Back, Then Stop",
+      "description": "Plan the currently open lower-gorge family route at Stony Brook State Park, with seasonal closures, stairs, parking, pets, restrooms and a hard turnaround.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/stony-brook-family-route-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/stony-brook-family-route-plan.webp",
+        "../assets/images/photos/stony-brook-family-route-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/strong-museum-of-play-with-kids.html",
+      "title": "The Strong Museum of Play With Kids: Pick Two Zones, Eat, Then Decide",
+      "description": "Plan The Strong Museum of Play with kids using two exhibit zones, a timed lunch and one after-lunch decision, with current tickets, parking, food and access details.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/strong-museum-play-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/strong-museum-play-family-plan.webp",
+        "../assets/images/photos/strong-museum-play-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/syracuse-family-day-trip-guide.html",
+      "title": "The Syracuse Family Day-Trip Guide",
+      "description": "Build a Syracuse family day trip around animals, science, parks, history, food and an easy weather backup without zigzagging across the county.",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/Onondaga%20Lake%20Park%20-%2020220506%20-%2003%20-%20Syracuse%20skyline%20from%20Willow%20Bay.jpg?width=1800",
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/Onondaga%20Lake%20Park%20-%2020220506%20-%2003%20-%20Syracuse%20skyline%20from%20Willow%20Bay.jpg?width=1800"
+      ]
+    },
+    {
+      "file": "guides/syracuse-family-membership-break-even-most-zoo.html",
+      "title": "Syracuse Family Membership Math: MOST, Zoo or Pay as You Go?",
+      "description": "Use current MOST and Rosamond Gifford Zoo examples, an editable break-even calculator and a realistic visit calendar before buying a family membership.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/membership-break-even-desk.webp",
+        "https://mradventuredad.com/assets/images/photos/membership-break-even-desk.webp",
+        "../assets/images/photos/membership-break-even-desk.webp"
+      ]
+    },
+    {
+      "file": "guides/syracuse-family-outing-picker-most-zoo-erie-canal-museum.html",
+      "title": "Syracuse Family Outing Picker: MOST vs Zoo vs Erie Canal Museum",
+      "description": "Choose the right Syracuse family outing by time, weather, energy and budget with a practical MOST, zoo and Erie Canal Museum comparison.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/syracuse-family-outing-picker.webp",
+        "https://mradventuredad.com/assets/images/photos/syracuse-family-outing-picker.webp",
+        "../assets/images/photos/syracuse-family-outing-picker.webp"
+      ]
+    },
+    {
+      "file": "guides/syracuse-october-family-plans-2026.html",
+      "title": "October with kids near Syracuse",
+      "description": "Plan October near Syracuse: October 10–12 booking alerts, apple and pumpkin outings, foliage walks, confirmed Halloween dates and rainy-day backups.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/green-lakes.webp",
+        "https://mradventuredad.com/assets/images/photos/green-lakes.webp",
+        "../assets/images/photos/green-lakes.webp"
+      ]
+    },
+    {
+      "file": "guides/syracuse-university-art-museum-with-kids.html",
+      "title": "Syracuse University Art Museum With Kids: Pick Three Works, Sketch One, Leave",
+      "description": "Plan a free 75-minute Syracuse University Art Museum visit with current hours, exhibition and parking checks, a three-work looking route, graphite-only sketch stop, accessibility questions, and low-energy backup.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/syracuse-university-art-museum-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/syracuse-university-art-museum-family-plan.webp",
+        "../assets/images/photos/syracuse-university-art-museum-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/taughannock-falls-with-kids.html",
+      "title": "Taughannock Falls With Kids: The Gorge-Trail Day That Actually Works",
+      "description": "A realistic Taughannock Falls family day plan with the Gorge Trail, current 2026 fees and trail status, parking, food, pets, accessibility, safety and backups.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/taughannock-falls.webp",
+        "https://mradventuredad.com/assets/images/photos/taughannock-falls.webp",
+        "../assets/images/photos/taughannock-falls.webp",
+        "../assets/images/taughannock-family-day-plan.svg"
+      ]
+    },
+    {
+      "file": "guides/teach-kids-read-trail-map-25-minute-game.html",
+      "title": "Teach Kids to Read a Trail Map: A 25-Minute Kitchen-Table Route Game",
+      "description": "Use one printed map, four symbol cards and a 25-minute route game to teach legend, start, route, bailout and explain-back without pretending it replaces navigation training.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/kids-trail-map-reading-game.webp",
+        "https://mradventuredad.com/assets/images/photos/kids-trail-map-reading-game.webp",
+        "../assets/images/photos/kids-trail-map-reading-game.webp"
+      ]
+    },
+    {
+      "file": "guides/thousand-islands-family-weekend.html",
+      "title": "A Thousand Islands Family Weekend That Does Not Feel Rushed",
+      "description": "A flexible Thousand Islands family weekend plan with one boat-focused day, one shore-focused day, weather backups and realistic pacing for kids.",
+      "images": []
+    },
+    {
+      "file": "guides/utica-childrens-museum-with-kids.html",
+      "title": "Utica Children’s Museum With Kids: Pick Three Galleries, Use The Cove, Leave Before the Climber Wins",
+      "description": "Plan a realistic Utica Children’s Museum visit with a three-gallery route, current admission and hour checks, parking, food and sensory logistics, a calm-space reset, and a clean exit.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/utica-childrens-museum-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/utica-childrens-museum-family-plan.webp",
+        "../assets/images/photos/utica-childrens-museum-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/utica-zoo-with-kids.html",
+      "title": "Utica Zoo With Kids: One Loop, One Keeper Talk, Then Leave",
+      "description": "Plan Utica Zoo with kids using one loop, one keeper talk and a clean exit, with current hours, admission, food, access, pet and weather logistics.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/utica-zoo-family-plan.webp",
+        "https://mradventuredad.com/assets/images/photos/utica-zoo-family-plan.webp",
+        "../assets/images/photos/utica-zoo-family-plan.webp"
+      ]
+    },
+    {
+      "file": "guides/watkins-glen-with-kids.html",
+      "title": "Watkins Glen With Kids: The Gorge-First Plan That Respects the Stairs",
+      "description": "A realistic Watkins Glen State Park family plan with the Gorge Trail, stairs, shuttle, 2026 pool hours and fees, parking, pets, accessibility, weather and backups.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/watkins-glen.webp",
+        "https://mradventuredad.com/assets/images/photos/watkins-glen.webp",
+        "../assets/images/photos/watkins-glen.webp",
+        "../assets/images/watkins-glen-family-plan.svg"
+      ]
+    },
+    {
+      "file": "guides/what-to-wear-howe-caverns-with-kids.html",
+      "title": "What to Wear at Howe Caverns With Kids: The 52°F, 139-Stair Packing Plan",
+      "description": "Pack for Howe Caverns’ 52°F cave, 139 stairs and no-bag rule with a practical layer, footwear and pocket plan for school-age kids.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/howe-caverns-52-degree-packing.webp",
+        "https://mradventuredad.com/assets/images/photos/howe-caverns-52-degree-packing.webp",
+        "../assets/images/photos/howe-caverns-52-degree-packing.webp"
+      ]
+    },
+    {
+      "file": "guides/winter-car-adventure-kit.html",
+      "title": "The Winter Family Car Adventure Kit",
+      "description": "Build a winter family car kit for Central New York day trips with warmth, traction, visibility, power, food, medication and an honest no-go decision.",
+      "images": []
+    },
+    {
+      "file": "guides/womens-rights-national-historical-park-with-kids.html",
+      "title": "Women’s Rights National Historical Park With Kids: The Chapel-First Seneca Falls Day",
+      "description": "A current chapel-first Seneca Falls family plan with fall hours, ranger programs, accessibility, parking, food, pets, weather and an honest exit.",
+      "images": [
+        "https://mradventuredad.com/assets/images/photos/womens-rights-history-day.webp",
+        "https://mradventuredad.com/assets/images/photos/womens-rights-history-day.webp",
+        "../assets/images/photos/womens-rights-history-day.webp"
+      ]
+    }
+  ]
+}

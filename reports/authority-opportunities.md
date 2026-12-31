@@ -161,6 +161,14 @@ No outreach, submission or account creation was performed.
 
 No outreach, submission, account creation or paid placement was performed.
 
+## 2026-12-31
+
+- **Cornell Lab K–12 Education / Nature Quests** — https://www.birds.cornell.edu/k12/quests/ — resource-fit opportunity for the observation-recording framework; pitch the notebook/clipboard/photo-log distinction as a family-friendly companion, with no claim of partnership.
+- **National Baseball Hall of Fame Visitor Services** — https://baseballhall.org/planyourvisit — factual-correction opportunity for current hours, ticket, closure and accessibility details in the three-hour family route.
+- **Cooperstown Chamber / visitor information** — https://www.cooperstownchamber.org/ — local planning-resource fit for a route that deliberately limits add-ons and sends readers to official Museum checks.
+
+No email, form submission, account creation, paid placement or link exchange was performed.
+
 ## 2026-11-02
 
 - **NYS DEC Region 7 / Labrador Hollow Unique Area** — https://dec.ny.gov/places/labrador-hollow-unique-area — factual-correction and accessible-route review for the independent boardwalk-first family plan; no endorsement implied.

@@ -416,6 +416,7 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "guides/family-nature-journal-notebook-clipboard-photo-log-guide.html") return catalog.fieldsketch;
   if (normalized === "guides/family-roadside-visibility-kit-triangles-led-beacons-flares-guide.html") return catalog.roadsidevisibility;
   if (["guides/great-bear-recreation-area-with-kids-apple-trail-plan.html", "guides/family-neighborhood-cleanup-30-minute-one-bag-plan.html"].includes(normalized)) return null;
   if (normalized === "guides/kids-winter-gaiters-low-mid-knee-high-boot-seal-guide.html") return catalog.wintergaiters;

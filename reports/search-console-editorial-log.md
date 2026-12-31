@@ -348,3 +348,11 @@ No outreach was sent. No outreach opportunity was logged because the on-site dec
 - Deliberately not chased: Howe Caverns (70/1/9.4), MOST (41/1/13.8) and folding wagon (23/1/13.2) already serve their intents.
 - Ignored as weak: one-to-three-impression fragments, branded noise and unstable isolated positions.
 - Portfolio: one Data-led, one Authority-expansion and one Exploration page.
+
+# 2026-12-31
+
+- Report generated: 2026-12-30; window 2026-11-30 through 2026-12-27; age one day.
+- Used: nature-observation-kit page at 65 impressions / 1 click / position 7.74 to steer one adjacent Data-led nature-journaling page without repeating the magnifier/bug-viewer intent.
+- Authority-expansion: National Baseball Hall of Fame three-hour Cooperstown route using official current hours, prices, closure and accessibility checks.
+- Exploration: no-spend three-cup ice-melt test for winter break; no event, product or commission dependency.
+- Deliberately ignored: isolated one-to-seven-impression fragments, branded noise and the contradictory zero-indexed sitemap row as too weak or diagnostic rather than editorial demand.
