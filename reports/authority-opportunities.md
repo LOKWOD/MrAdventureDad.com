@@ -232,3 +232,11 @@ No outreach, submission, account creation or paid placement was performed.
 - **New York State DEC recycling education** — https://dec.ny.gov/environmental-protection/recycling-composting/waste-reduction/recycling-events-you-can-organize — educational-resource fit for the one-bag, traffic-free family cleanup framework.
 
 No outreach, submission, account creation or paid placement was performed.
+
+## 2027-01-02 — winter family planning cluster
+
+- **Syracuse Parks, Recreation & Youth Programs** — https://www.syracuse.gov/parks — Shareable asset: rink-picker decision matrix. Honest pitch: a weather/skill/exit framework helps families choose an appropriate city rink without implying a schedule or endorsement.
+- **Skaneateles Community Center** — https://www.skaneateles.com/community-center — Shareable asset: rink-picker cost and rent-first guidance. Honest pitch: links families to the official schedule and explains when an enclosed session is the better fit.
+- **USDA FSIS** — https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics — Shareable asset: hot/cold/back-up lunch card. Honest pitch: a plain-language field checklist points families to primary food-safety guidance.
+
+No outreach sent; these are qualified opportunities only.

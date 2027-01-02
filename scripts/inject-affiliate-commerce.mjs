@@ -446,6 +446,8 @@ function productsFor(path, text) {
   if (normalized === "guides/kids-snowshoes-molded-adjustable-frame-fit-guide.html") return catalog.snowshoes;
   if (["guides/ganondagan-state-historic-site-with-kids.html", "guides/family-coat-pocket-reset-20-minute-system.html"].includes(normalized)) return null;
   if (normalized === "guides/kids-ice-skates-figure-hockey-adjustable-fit-guide.html") return catalog.iceskates;
+  if (normalized === "guides/syracuse-ice-skating-with-kids-rink-picker.html") return catalog.iceskates;
+  if (["guides/family-winter-day-trip-lunch-plan-hot-cold-backup.html", "guides/family-paper-snowflake-engineering-lab-30-minute.html"].includes(normalized)) return null;
   if (["guides/great-swamp-conservancy-with-kids.html", "guides/family-recipe-scaling-25-minute-math-lab.html"].includes(normalized)) return null;
   if (["guides/rochester-museum-science-center-with-kids.html", "guides/family-laundry-care-label-sort-25-minute-lesson.html"].includes(normalized)) return null;
   if (["guides/first-cave-tour-with-kids-readiness-plan.html", "guides/old-erie-canal-state-historic-park-with-kids.html"].includes(normalized)) return null;
